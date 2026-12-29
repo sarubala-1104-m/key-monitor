@@ -3,4 +3,3 @@ node_modules/
 agent/config.json
 agent/.venv/
 data/store.json
-__pycache__/
