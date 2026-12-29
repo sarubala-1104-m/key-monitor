@@ -1,0 +1,2166 @@
+{
+  "admins": [
+    {
+      "id": "df47519a-ea98-4e9e-9ecb-f74e760650fd",
+      "username": "admin",
+      "passwordHash": "$2a$12$ZpP80uGNYE9Li9viMLYGBO8xuldYWbEfHdXuOJA2bEv/KMue.jYx."
+    }
+  ],
+  "devices": [
+    {
+      "id": "a9ef4bcc-8829-445d-8f69-26df661df6fa",
+      "name": "DESKTOP-7AB3C8S",
+      "owner": "",
+      "tokenHash": "f6616b23e69c8b80f3e6a5ebe1ed3c2401c8dbef3d6931cfdccc2d255b89a549",
+      "createdAt": "2026-12-27T17:39:23.726Z",
+      "lastSeen": null,
+      "revoked": true,
+      "metrics": null
+    },
+    {
+      "id": "e97d3d5e-d397-4ac8-97bb-9e0bd913f758",
+      "name": "SAru",
+      "owner": "",
+      "tokenHash": "8914fc88eea47fdadf33302975f0b3090e3b7751b661e32190400c95a1928cd5",
+      "createdAt": "2026-12-27T18:47:01.743Z",
+      "lastSeen": "2026-12-27T19:20:42.879Z",
+      "revoked": false,
+      "metrics": {
+        "hostname": "DESKTOP-M7I57RP",
+        "platform": "Windows",
+        "cpuPercent": 83.1,
+        "memoryPercent": 81.2,
+        "diskPercent": 1.5,
+        "processCount": 186,
+        "keyboardEventCount": 105,
+        "lastKeyboardActivity": "2026-12-27T19:18:41Z",
+        "activityStatus": "idle",
+        "agentVersion": "1.1.0"
+      }
+    },
+    {
+      "id": "cba02a9d-06c1-4b79-b497-3aba7f3c331e",
+      "name": "Sudhakar",
+      "owner": "",
+      "tokenHash": "cc9bc2f16c989f0e4c1d8e29be8529db967b2542aadffa540244b14639beee5a",
+      "createdAt": "2026-12-27T19:33:36.988Z",
+      "lastSeen": "2026-12-28T03:39:46.659Z",
+      "revoked": false,
+      "metrics": {
+        "hostname": "DESKTOP-M7I57RP",
+        "platform": "Windows",
+        "cpuPercent": 100,
+        "memoryPercent": 93.6,
+        "diskPercent": 1.5,
+        "processCount": 189,
+        "keyboardEventCount": 42,
+        "key": "Key.ctrl_l",
+        "lastKeyboardActivity": "2026-12-28T03:39:46Z",
+        "activityStatus": "active",
+        "agentVersion": "1.1.0"
+      }
+    }
+  ],
+  "events": [
+    {
+      "id": "a61bebb1-2e6e-4b6a-b92c-1673868ae594",
+      "deviceId": "cba02a9d-06c1-4b79-b497-3aba7f3c331e",
+      "type": "heartbeat",
+      "detail": "Keyboard Activity:  Key.ctrl_l  ; 42 keyboard events since agent start",
+      "time": "2026-12-28T03:39:46.659Z"
+    },
+    {
+      "id": "4b9adb6e-e018-48e3-ab18-2903e1824a44",
+      "deviceId": "cba02a9d-06c1-4b79-b497-3aba7f3c331e",
+      "type": "heartbeat",
+      "detail": "Keyboard Activity:  Key.ctrl_l  ; 38 keyboard events since agent start",
+      "time": "2026-12-28T03:39:46.087Z"
+    },
+    {
+      "id": "876bda2c-a79c-459c-a350-990e95c29854",
+      "deviceId": "cba02a9d-06c1-4b79-b497-3aba7f3c331e",
+      "type": "heartbeat",
+      "detail": "Keyboard Activity:  Key.backspace  ; 37 keyboard events since agent start",
+      "time": "2026-12-28T03:33:46.510Z"
+    },
+    {
+      "id": "c6fcbc4c-bef7-40a6-a814-3692e940f113",
+      "deviceId": "cba02a9d-06c1-4b79-b497-3aba7f3c331e",
+      "type": "heartbeat",
+      "detail": "Keyboard Activity:  Key.down  ; 36 keyboard events since agent start",
+      "time": "2026-12-28T03:33:45.964Z"
+    },
+    {
+      "id": "1fe86f57-1e56-43d3-bbf6-ed9f448f4689",
+      "deviceId": "cba02a9d-06c1-4b79-b497-3aba7f3c331e",
+      "type": "heartbeat",
+      "detail": "Keyboard Activity:  Key.backspace  ; 35 keyboard events since agent start",
+      "time": "2026-12-28T03:33:42.992Z"
+    },
+    {
+      "id": "0b39e22c-6e45-4383-8e50-ad3d8530fa90",
+      "deviceId": "cba02a9d-06c1-4b79-b497-3aba7f3c331e",
+      "type": "heartbeat",
+      "detail": "Keyboard Activity:  Key.backspace  ; 34 keyboard events since agent start",
+      "time": "2026-12-28T03:33:11.189Z"
+    },
+    {
+      "id": "b0cee47e-0d98-4e7c-a809-39c7e0d80f43",
+      "deviceId": "cba02a9d-06c1-4b79-b497-3aba7f3c331e",
+      "type": "heartbeat",
+      "detail": "Keyboard Activity:  .  ; 33 keyboard events since agent start",
+      "time": "2026-12-28T03:32:35.482Z"
+    },
+    {
+      "id": "b06f2caa-5661-4352-a97d-3b30925cb934",
+      "deviceId": "cba02a9d-06c1-4b79-b497-3aba7f3c331e",
+      "type": "heartbeat",
+      "detail": "Keyboard Activity:  Key.backspace  ; 32 keyboard events since agent start",
+      "time": "2026-12-28T03:32:34.072Z"
+    },
+    {
+      "id": "74e4e76d-385b-4309-bc9c-b2da4a887fe0",
+      "deviceId": "cba02a9d-06c1-4b79-b497-3aba7f3c331e",
+      "type": "heartbeat",
+      "detail": "Keyboard Activity:  3  ; 31 keyboard events since agent start",
+      "time": "2026-12-28T03:31:45.844Z"
+    },
+    {
+      "id": "eb16f0c4-ffc5-4b3f-9db2-d11814889f85",
+      "deviceId": "cba02a9d-06c1-4b79-b497-3aba7f3c331e",
+      "type": "heartbeat",
+      "detail": "Keyboard Activity:  1  ; 29 keyboard events since agent start",
+      "time": "2026-12-28T03:31:45.316Z"
+    },
+    {
+      "id": "ab655c79-e535-410e-8714-14636b01dfa8",
+      "deviceId": "cba02a9d-06c1-4b79-b497-3aba7f3c331e",
+      "type": "heartbeat",
+      "detail": "Keyboard Activity:  Key.enter  ; 28 keyboard events since agent start",
+      "time": "2026-12-28T03:31:40.256Z"
+    },
+    {
+      "id": "ad60d6bf-5e60-43a7-b1ad-a682d16c5090",
+      "deviceId": "cba02a9d-06c1-4b79-b497-3aba7f3c331e",
+      "type": "heartbeat",
+      "detail": "Keyboard Activity:Key.ctrl_l; 18 keyboard events since agent start",
+      "time": "2026-12-28T03:31:35.600Z"
+    },
+    {
+      "id": "e8892240-6747-45ca-bcc1-18bc3d725e56",
+      "deviceId": "cba02a9d-06c1-4b79-b497-3aba7f3c331e",
+      "type": "heartbeat",
+      "detail": "Keyboard Activity:Key.ctrl_l; 16 keyboard events since agent start",
+      "time": "2026-12-28T03:31:35.058Z"
+    },
+    {
+      "id": "40b60fb3-c556-4963-adeb-48c5a02efc41",
+      "deviceId": "cba02a9d-06c1-4b79-b497-3aba7f3c331e",
+      "type": "heartbeat",
+      "detail": "Keyboard Activity:\u0013; 15 keyboard events since agent start",
+      "time": "2026-12-28T03:31:33.209Z"
+    },
+    {
+      "id": "c62ba04f-e967-44de-9f73-be0e656da7ae",
+      "deviceId": "cba02a9d-06c1-4b79-b497-3aba7f3c331e",
+      "type": "heartbeat",
+      "detail": "Keyboard Activity:Key.ctrl_l; 14 keyboard events since agent start",
+      "time": "2026-12-28T03:31:32.586Z"
+    },
+    {
+      "id": "27be34e3-c000-4084-9904-978f02ef81bf",
+      "deviceId": "cba02a9d-06c1-4b79-b497-3aba7f3c331e",
+      "type": "heartbeat",
+      "detail": "Keyboard Activity:Key.space; 13 keyboard events since agent start",
+      "time": "2026-12-28T03:31:30.934Z"
+    },
+    {
+      "id": "4f7e0964-fbf1-4058-9f7b-dbad56974ea0",
+      "deviceId": "cba02a9d-06c1-4b79-b497-3aba7f3c331e",
+      "type": "heartbeat",
+      "detail": "Keyboard Activity:Key.space; 12 keyboard events since agent start",
+      "time": "2026-12-28T03:31:29.451Z"
+    },
+    {
+      "id": "41a3525d-80a6-4d02-a8dd-0ca3c0bb4ed6",
+      "deviceId": "cba02a9d-06c1-4b79-b497-3aba7f3c331e",
+      "type": "heartbeat",
+      "detail": "Keyboard Activity:Key.space; 11 keyboard events since agent start",
+      "time": "2026-12-28T03:31:27.193Z"
+    },
+    {
+      "id": "234825f1-d4b1-4570-86ee-ac3777e5ac5a",
+      "deviceId": "cba02a9d-06c1-4b79-b497-3aba7f3c331e",
+      "type": "heartbeat",
+      "detail": "Keyboard Activity:Key.space; 10 keyboard events since agent start",
+      "time": "2026-12-28T03:31:25.095Z"
+    },
+    {
+      "id": "a552efd7-ad3b-4498-beb1-926f18ff1d0f",
+      "deviceId": "cba02a9d-06c1-4b79-b497-3aba7f3c331e",
+      "type": "heartbeat",
+      "detail": "Keyboard Activity:d; 9 keyboard events since agent start",
+      "time": "2026-12-28T03:31:09.972Z"
+    },
+    {
+      "id": "ea249b83-30c8-4e76-8dc2-7972f353cce1",
+      "deviceId": "cba02a9d-06c1-4b79-b497-3aba7f3c331e",
+      "type": "heartbeat",
+      "detail": "Keyboard Activity:s; 8 keyboard events since agent start",
+      "time": "2026-12-28T03:31:09.443Z"
+    },
+    {
+      "id": "ecae9b77-4a28-4f05-925a-68fc1af9995c",
+      "deviceId": "cba02a9d-06c1-4b79-b497-3aba7f3c331e",
+      "type": "heartbeat",
+      "detail": "Keyboard Activity:v; 7 keyboard events since agent start",
+      "time": "2026-12-28T03:31:08.596Z"
+    },
+    {
+      "id": "213647dd-9e44-4a42-be16-f549d02f5320",
+      "deviceId": "cba02a9d-06c1-4b79-b497-3aba7f3c331e",
+      "type": "heartbeat",
+      "detail": "Keyboard Activity:s; 5 keyboard events since agent start",
+      "time": "2026-12-28T03:31:08.067Z"
+    },
+    {
+      "id": "82cbc4f8-91bc-4b4c-914a-91f06694b4c9",
+      "deviceId": "cba02a9d-06c1-4b79-b497-3aba7f3c331e",
+      "type": "heartbeat",
+      "detail": "Keyboard Activity:x; 4 keyboard events since agent start",
+      "time": "2026-12-28T03:30:10.849Z"
+    },
+    {
+      "id": "b757a954-0ad0-4518-a8a0-078b12b05c71",
+      "deviceId": "cba02a9d-06c1-4b79-b497-3aba7f3c331e",
+      "type": "heartbeat",
+      "detail": "Keyboard Activity:a; 2 keyboard events since agent start",
+      "time": "2026-12-28T03:30:10.310Z"
+    },
+    {
+      "id": "388bd8fa-032e-4cf8-83ed-5e435d973198",
+      "deviceId": "cba02a9d-06c1-4b79-b497-3aba7f3c331e",
+      "type": "heartbeat",
+      "detail": "Keyboard Activity:z; 1 keyboard events since agent start",
+      "time": "2026-12-28T03:30:09.656Z"
+    },
+    {
+      "id": "39dcf216-6a17-457d-afea-e5d9078a8593",
+      "deviceId": "cba02a9d-06c1-4b79-b497-3aba7f3c331e",
+      "type": "heartbeat",
+      "detail": "Keyboard Activity:\u0003; 161 keyboard events since agent start",
+      "time": "2026-12-28T03:30:03.639Z"
+    },
+    {
+      "id": "d02b56e6-90c3-4526-b9c0-dc76129ffe3a",
+      "deviceId": "cba02a9d-06c1-4b79-b497-3aba7f3c331e",
+      "type": "heartbeat",
+      "detail": "Keyboard Activity:Key.ctrl_l; 160 keyboard events since agent start",
+      "time": "2026-12-28T03:30:03.114Z"
+    },
+    {
+      "id": "1ba49282-d646-46e9-aaea-6527b08e1c20",
+      "deviceId": "cba02a9d-06c1-4b79-b497-3aba7f3c331e",
+      "type": "heartbeat",
+      "detail": "Keyboard Activity:j; 159 keyboard events since agent start",
+      "time": "2026-12-28T03:24:16.053Z"
+    },
+    {
+      "id": "650f6346-f5d1-4e85-88d2-2b67f45e8453",
+      "deviceId": "cba02a9d-06c1-4b79-b497-3aba7f3c331e",
+      "type": "heartbeat",
+      "detail": "Keyboard Activity:b; 158 keyboard events since agent start",
+      "time": "2026-12-28T03:24:15.529Z"
+    },
+    {
+      "id": "3200c2a2-125b-43dd-a00f-6b8d18cfe5e8",
+      "deviceId": "cba02a9d-06c1-4b79-b497-3aba7f3c331e",
+      "type": "heartbeat",
+      "detail": "Keyboard Activity:Key.space; 157 keyboard events since agent start",
+      "time": "2026-12-28T03:24:15.005Z"
+    },
+    {
+      "id": "1ca14b73-c318-4b16-9bce-47db3f748a34",
+      "deviceId": "cba02a9d-06c1-4b79-b497-3aba7f3c331e",
+      "type": "heartbeat",
+      "detail": "Keyboard Activity:j; 156 keyboard events since agent start",
+      "time": "2026-12-28T03:24:14.482Z"
+    },
+    {
+      "id": "ec41c47e-a076-46d0-b0d8-7b641642d957",
+      "deviceId": "cba02a9d-06c1-4b79-b497-3aba7f3c331e",
+      "type": "heartbeat",
+      "detail": "Keyboard Activity:b; 154 keyboard events since agent start",
+      "time": "2026-12-28T03:24:13.958Z"
+    },
+    {
+      "id": "b9368cf5-80d9-42e8-b894-172af4268b9e",
+      "deviceId": "cba02a9d-06c1-4b79-b497-3aba7f3c331e",
+      "type": "heartbeat",
+      "detail": "Keyboard Activity:n; 152 keyboard events since agent start",
+      "time": "2026-12-28T03:24:13.432Z"
+    },
+    {
+      "id": "f1b7fd31-4e5e-4aef-bfe1-ad97c9e66111",
+      "deviceId": "cba02a9d-06c1-4b79-b497-3aba7f3c331e",
+      "type": "heartbeat",
+      "detail": "Keyboard Activity:i; 151 keyboard events since agent start",
+      "time": "2026-12-28T03:24:12.909Z"
+    },
+    {
+      "id": "b37cd0bc-dacd-4040-9089-e00a94530446",
+      "deviceId": "cba02a9d-06c1-4b79-b497-3aba7f3c331e",
+      "type": "heartbeat",
+      "detail": "Keyboard Activity:n; 149 keyboard events since agent start",
+      "time": "2026-12-28T03:24:12.386Z"
+    },
+    {
+      "id": "0fedc3ae-a9ea-4436-b126-c78bfd92ffbc",
+      "deviceId": "cba02a9d-06c1-4b79-b497-3aba7f3c331e",
+      "type": "heartbeat",
+      "detail": "Keyboard Activity:k; 147 keyboard events since agent start",
+      "time": "2026-12-28T03:24:11.860Z"
+    },
+    {
+      "id": "31af8b86-9677-4fb0-9e44-22089446730b",
+      "deviceId": "cba02a9d-06c1-4b79-b497-3aba7f3c331e",
+      "type": "heartbeat",
+      "detail": "Keyboard Activity:3; 146 keyboard events since agent start",
+      "time": "2026-12-28T03:24:00.855Z"
+    },
+    {
+      "id": "fd008f8a-1d7f-40a9-ad43-619e84dd2fab",
+      "deviceId": "cba02a9d-06c1-4b79-b497-3aba7f3c331e",
+      "type": "heartbeat",
+      "detail": "Keyboard Activity:1; 144 keyboard events since agent start",
+      "time": "2026-12-28T03:24:00.330Z"
+    },
+    {
+      "id": "db5098bf-992b-4a8c-bf3a-4e30319b445d",
+      "deviceId": "cba02a9d-06c1-4b79-b497-3aba7f3c331e",
+      "type": "heartbeat",
+      "detail": "Keyboard Activity:Key.enter; 143 keyboard events since agent start",
+      "time": "2026-12-28T03:23:53.939Z"
+    },
+    {
+      "id": "55fd246e-0c36-47b5-9557-a5480cc8348c",
+      "deviceId": "cba02a9d-06c1-4b79-b497-3aba7f3c331e",
+      "type": "heartbeat",
+      "detail": "Keyboard Activity: undefinedKey.ctrl_l; 140 keyboard events since agent start",
+      "time": "2026-12-28T03:23:49.193Z"
+    },
+    {
+      "id": "ab70f0dc-f14a-4366-baa7-065d4491da0f",
+      "deviceId": "cba02a9d-06c1-4b79-b497-3aba7f3c331e",
+      "type": "heartbeat",
+      "detail": "Keyboard Activity: undefined\u0013; 139 keyboard events since agent start",
+      "time": "2026-12-28T03:23:47.030Z"
+    },
+    {
+      "id": "3a1bca9e-517b-494a-9460-d21be027ecb3",
+      "deviceId": "cba02a9d-06c1-4b79-b497-3aba7f3c331e",
+      "type": "heartbeat",
+      "detail": "Keyboard Activity: undefinedKey.ctrl_l; 138 keyboard events since agent start",
+      "time": "2026-12-28T03:23:46.488Z"
+    },
+    {
+      "id": "5025279d-3ac3-4c3a-9493-7c240e6dd1c3",
+      "deviceId": "cba02a9d-06c1-4b79-b497-3aba7f3c331e",
+      "type": "heartbeat",
+      "detail": "Keyboard Activity: undefinedKey.ctrl_l; 135 keyboard events since agent start",
+      "time": "2026-12-28T03:23:45.960Z"
+    },
+    {
+      "id": "62ba3cf5-03eb-48bd-8cbb-2bbdce5ca5eb",
+      "deviceId": "cba02a9d-06c1-4b79-b497-3aba7f3c331e",
+      "type": "heartbeat",
+      "detail": "Keyboard Activity: undefinedKey.backspace; 134 keyboard events since agent start",
+      "time": "2026-12-28T03:23:39.497Z"
+    },
+    {
+      "id": "072eb631-32d5-497d-891b-b1a3c8396ebe",
+      "deviceId": "cba02a9d-06c1-4b79-b497-3aba7f3c331e",
+      "type": "heartbeat",
+      "detail": "Keyboard Activity: undefinedg; 133 keyboard events since agent start",
+      "time": "2026-12-28T03:22:57.737Z"
+    },
+    {
+      "id": "f21db1aa-879b-49c6-94eb-fff4c1c4a5ae",
+      "deviceId": "cba02a9d-06c1-4b79-b497-3aba7f3c331e",
+      "type": "heartbeat",
+      "detail": "Keyboard Activity: undefinedd; 130 keyboard events since agent start",
+      "time": "2026-12-28T03:22:57.087Z"
+    },
+    {
+      "id": "f8981cf9-b366-4482-82d6-04fbf44f0d94",
+      "deviceId": "cba02a9d-06c1-4b79-b497-3aba7f3c331e",
+      "type": "heartbeat",
+      "detail": "Keyboard Activity: undefineds; 129 keyboard events since agent start",
+      "time": "2026-12-28T03:22:56.561Z"
+    },
+    {
+      "id": "697b9f2e-4298-4f5d-976a-24fbf76f4437",
+      "deviceId": "cba02a9d-06c1-4b79-b497-3aba7f3c331e",
+      "type": "heartbeat",
+      "detail": "Keyboard Activity: undefinedKey.enter; 128 keyboard events since agent start",
+      "time": "2026-12-28T03:22:54.495Z"
+    },
+    {
+      "id": "f81bac13-f2fc-4cf1-82f2-8e0c04713f3a",
+      "deviceId": "cba02a9d-06c1-4b79-b497-3aba7f3c331e",
+      "type": "heartbeat",
+      "detail": "Keyboard Activity: undefinedKey.ctrl_l; 125 keyboard events since agent start",
+      "time": "2026-12-28T03:22:49.868Z"
+    },
+    {
+      "id": "d208db70-dc80-452d-a1b5-8fd3e0640caa",
+      "deviceId": "cba02a9d-06c1-4b79-b497-3aba7f3c331e",
+      "type": "heartbeat",
+      "detail": "Keyboard Activity: undefinedy; 124 keyboard events since agent start",
+      "time": "2026-12-28T03:22:47.500Z"
+    },
+    {
+      "id": "7546f53f-c42a-4c0e-9a13-4fe7cc338e72",
+      "deviceId": "cba02a9d-06c1-4b79-b497-3aba7f3c331e",
+      "type": "heartbeat",
+      "detail": "Keyboard Activity: undefinedk; 122 keyboard events since agent start",
+      "time": "2026-12-28T03:22:46.799Z"
+    },
+    {
+      "id": "bee6f91f-eeb4-4727-99c5-a0282f0cc9d4",
+      "deviceId": "cba02a9d-06c1-4b79-b497-3aba7f3c331e",
+      "type": "heartbeat",
+      "detail": "Keyboard Activity: undefined.; 121 keyboard events since agent start",
+      "time": "2026-12-28T03:22:46.146Z"
+    },
+    {
+      "id": "ec357fbd-05a5-48a3-8b23-1e8fdd452276",
+      "deviceId": "cba02a9d-06c1-4b79-b497-3aba7f3c331e",
+      "type": "heartbeat",
+      "detail": "Keyboard Activity: undefinedKey.enter; 120 keyboard events since agent start",
+      "time": "2026-12-28T03:21:40.731Z"
+    },
+    {
+      "id": "821030d5-b644-4117-bca4-beec4272cc96",
+      "deviceId": "cba02a9d-06c1-4b79-b497-3aba7f3c331e",
+      "type": "heartbeat",
+      "detail": "Keyboard Activity: undefineds; 119 keyboard events since agent start",
+      "time": "2026-12-28T03:21:40.206Z"
+    },
+    {
+      "id": "887c7bf6-fb03-4821-b4c3-ae14d06701f4",
+      "deviceId": "cba02a9d-06c1-4b79-b497-3aba7f3c331e",
+      "type": "heartbeat",
+      "detail": "Keyboard Activity: undefinedc; 117 keyboard events since agent start",
+      "time": "2026-12-28T03:21:39.670Z"
+    },
+    {
+      "id": "0dce8d04-ce87-45bd-b903-60abba7c07cd",
+      "deviceId": "cba02a9d-06c1-4b79-b497-3aba7f3c331e",
+      "type": "heartbeat",
+      "detail": "Keyboard Activity: undefined$; 116 keyboard events since agent start",
+      "time": "2026-12-28T03:21:23.070Z"
+    },
+    {
+      "id": "8c5d0e89-c856-4c0d-98bc-4f1ec5f427bd",
+      "deviceId": "cba02a9d-06c1-4b79-b497-3aba7f3c331e",
+      "type": "heartbeat",
+      "detail": "Keyboard Activity: undefinedKey.shift; 96 keyboard events since agent start",
+      "time": "2026-12-28T03:21:22.543Z"
+    },
+    {
+      "id": "46d0326d-17a5-4755-a52c-9a117b0ef6e2",
+      "deviceId": "cba02a9d-06c1-4b79-b497-3aba7f3c331e",
+      "type": "heartbeat",
+      "detail": "Keyboard Activity: undefinedKey.shift; 82 keyboard events since agent start",
+      "time": "2026-12-28T03:21:22.015Z"
+    },
+    {
+      "id": "96bd618f-1bbc-4c12-8243-db700d93e033",
+      "deviceId": "cba02a9d-06c1-4b79-b497-3aba7f3c331e",
+      "type": "heartbeat",
+      "detail": "Keyboard Activity: undefinedKey.left; 80 keyboard events since agent start",
+      "time": "2026-12-28T03:21:21.477Z"
+    },
+    {
+      "id": "f95befdb-0159-47d3-a057-598693943688",
+      "deviceId": "cba02a9d-06c1-4b79-b497-3aba7f3c331e",
+      "type": "heartbeat",
+      "detail": "Keyboard Activity: undefined{; 79 keyboard events since agent start",
+      "time": "2026-12-28T03:21:20.722Z"
+    },
+    {
+      "id": "70a2817d-6842-4e43-876b-0256be16a02e",
+      "deviceId": "cba02a9d-06c1-4b79-b497-3aba7f3c331e",
+      "type": "heartbeat",
+      "detail": "Keyboard Activity: undefinedKey.shift_r; 78 keyboard events since agent start",
+      "time": "2026-12-28T03:21:20.187Z"
+    },
+    {
+      "id": "24abf909-1c84-456b-b97a-0ca35d141404",
+      "deviceId": "cba02a9d-06c1-4b79-b497-3aba7f3c331e",
+      "type": "heartbeat",
+      "detail": "Keyboard Activity: undefinedKey.left; 77 keyboard events since agent start",
+      "time": "2026-12-28T03:21:19.662Z"
+    },
+    {
+      "id": "d260d130-724d-4bbb-bc9f-b95d0ccfd597",
+      "deviceId": "cba02a9d-06c1-4b79-b497-3aba7f3c331e",
+      "type": "heartbeat",
+      "detail": "Keyboard Activity: undefinedKey.right; 76 keyboard events since agent start",
+      "time": "2026-12-28T03:21:19.132Z"
+    },
+    {
+      "id": "c41d3873-0944-4133-b871-685b335e9099",
+      "deviceId": "cba02a9d-06c1-4b79-b497-3aba7f3c331e",
+      "type": "heartbeat",
+      "detail": "Keyboard Activity: undefinedKey.right; 75 keyboard events since agent start",
+      "time": "2026-12-28T03:21:18.606Z"
+    },
+    {
+      "id": "5fa7d89d-a199-4fff-b8e7-ce24f2d7339f",
+      "deviceId": "cba02a9d-06c1-4b79-b497-3aba7f3c331e",
+      "type": "heartbeat",
+      "detail": "Keyboard Activity: undefinedKey.right; 74 keyboard events since agent start",
+      "time": "2026-12-28T03:21:18.049Z"
+    },
+    {
+      "id": "7965ce69-a243-4b24-80df-0e5ad32b08a4",
+      "deviceId": "cba02a9d-06c1-4b79-b497-3aba7f3c331e",
+      "type": "heartbeat",
+      "detail": "Keyboard Activity: undefinedKey.left; 71 keyboard events since agent start",
+      "time": "2026-12-28T03:21:17.188Z"
+    },
+    {
+      "id": "b580f027-3dfa-4544-90b5-139a9323259a",
+      "deviceId": "cba02a9d-06c1-4b79-b497-3aba7f3c331e",
+      "type": "heartbeat",
+      "detail": "Keyboard Activity: undefinedKey.left; 68 keyboard events since agent start",
+      "time": "2026-12-28T03:21:16.647Z"
+    },
+    {
+      "id": "be8f879a-3a8b-439a-a4ea-bf817bea3a68",
+      "deviceId": "cba02a9d-06c1-4b79-b497-3aba7f3c331e",
+      "type": "heartbeat",
+      "detail": "Keyboard Activity: undefinedKey.ctrl_l; 66 keyboard events since agent start",
+      "time": "2026-12-28T03:21:16.120Z"
+    },
+    {
+      "id": "bc62c837-40f3-4586-b011-995add8dcd30",
+      "deviceId": "cba02a9d-06c1-4b79-b497-3aba7f3c331e",
+      "type": "heartbeat",
+      "detail": "Keyboard Activity: undefinedKey.right; 65 keyboard events since agent start",
+      "time": "2026-12-28T03:21:15.594Z"
+    },
+    {
+      "id": "ef3a24cb-21d2-456e-9e6e-eaddc57301fb",
+      "deviceId": "cba02a9d-06c1-4b79-b497-3aba7f3c331e",
+      "type": "heartbeat",
+      "detail": "Keyboard Activity: undefineds; 64 keyboard events since agent start",
+      "time": "2026-12-28T03:21:14.616Z"
+    },
+    {
+      "id": "738154ef-10ce-4734-8dd2-4efb55398c32",
+      "deviceId": "cba02a9d-06c1-4b79-b497-3aba7f3c331e",
+      "type": "heartbeat",
+      "detail": "Keyboard Activity: undefinedi; 62 keyboard events since agent start",
+      "time": "2026-12-28T03:21:14.055Z"
+    },
+    {
+      "id": "48598636-d9fa-4102-a16b-eb4b9c0c8969",
+      "deviceId": "cba02a9d-06c1-4b79-b497-3aba7f3c331e",
+      "type": "heartbeat",
+      "detail": "Keyboard Activity: undefinedr; 61 keyboard events since agent start",
+      "time": "2026-12-28T03:21:12.650Z"
+    },
+    {
+      "id": "5a8aec9b-6d8c-4a4b-939b-cbf3eb63a210",
+      "deviceId": "cba02a9d-06c1-4b79-b497-3aba7f3c331e",
+      "type": "heartbeat",
+      "detail": "Keyboard Activity: undefined.; 57 keyboard events since agent start",
+      "time": "2026-12-28T03:21:11.873Z"
+    },
+    {
+      "id": "c010b20a-33c8-4858-981d-dacab115bf2a",
+      "deviceId": "cba02a9d-06c1-4b79-b497-3aba7f3c331e",
+      "type": "heartbeat",
+      "detail": "Keyboard Activity: undefinedd; 56 keyboard events since agent start",
+      "time": "2026-12-28T03:21:11.094Z"
+    },
+    {
+      "id": "9b944fd0-dd3a-4c39-b97f-3e2ff85c28df",
+      "deviceId": "cba02a9d-06c1-4b79-b497-3aba7f3c331e",
+      "type": "heartbeat",
+      "detail": "Keyboard Activity: undefinedKey.left; 55 keyboard events since agent start",
+      "time": "2026-12-28T03:21:09.040Z"
+    },
+    {
+      "id": "4f653055-2313-4011-88f9-78d7aaa82ab8",
+      "deviceId": "cba02a9d-06c1-4b79-b497-3aba7f3c331e",
+      "type": "heartbeat",
+      "detail": "Keyboard Activity: undefined); 54 keyboard events since agent start",
+      "time": "2026-12-28T03:21:07.795Z"
+    },
+    {
+      "id": "f7b58563-5772-4e6a-8d16-bd761073cc50",
+      "deviceId": "cba02a9d-06c1-4b79-b497-3aba7f3c331e",
+      "type": "heartbeat",
+      "detail": "Keyboard Activity: undefinedKey.shift_r; 52 keyboard events since agent start",
+      "time": "2026-12-28T03:21:07.154Z"
+    },
+    {
+      "id": "5de518d4-e086-4c4b-804d-56af87cd382e",
+      "deviceId": "cba02a9d-06c1-4b79-b497-3aba7f3c331e",
+      "type": "heartbeat",
+      "detail": "Keyboard Activity: undefinedg; 51 keyboard events since agent start",
+      "time": "2026-12-28T03:21:06.486Z"
+    },
+    {
+      "id": "751f7f71-1493-4384-9ad4-77647139c32f",
+      "deviceId": "cba02a9d-06c1-4b79-b497-3aba7f3c331e",
+      "type": "heartbeat",
+      "detail": "Keyboard Activity: undefinedl; 49 keyboard events since agent start",
+      "time": "2026-12-28T03:21:05.854Z"
+    },
+    {
+      "id": "ec34e36d-fa8b-4717-8f07-cf771982968d",
+      "deviceId": "cba02a9d-06c1-4b79-b497-3aba7f3c331e",
+      "type": "heartbeat",
+      "detail": "Keyboard Activity: undefinede; 47 keyboard events since agent start",
+      "time": "2026-12-28T03:21:05.045Z"
+    },
+    {
+      "id": "3bce629f-c7c2-4fcf-b3f6-c4b4a8e5f230",
+      "deviceId": "cba02a9d-06c1-4b79-b497-3aba7f3c331e",
+      "type": "heartbeat",
+      "detail": "Keyboard Activity: undefinedl; 46 keyboard events since agent start",
+      "time": "2026-12-28T03:21:04.510Z"
+    },
+    {
+      "id": "0d0eb92a-f428-4f45-8bf4-dbdeab7fe7b9",
+      "deviceId": "cba02a9d-06c1-4b79-b497-3aba7f3c331e",
+      "type": "heartbeat",
+      "detail": "Keyboard Activity: undefinedn; 43 keyboard events since agent start",
+      "time": "2026-12-28T03:21:03.886Z"
+    },
+    {
+      "id": "b5e19aba-261c-4358-9cda-1f88e7697c5c",
+      "deviceId": "cba02a9d-06c1-4b79-b497-3aba7f3c331e",
+      "type": "heartbeat",
+      "detail": "Keyboard Activity: undefinedc; 41 keyboard events since agent start",
+      "time": "2026-12-28T03:21:03.351Z"
+    },
+    {
+      "id": "201afd56-b74e-43cb-a267-d9c92441428e",
+      "deviceId": "cba02a9d-06c1-4b79-b497-3aba7f3c331e",
+      "type": "heartbeat",
+      "detail": "Keyboard Activity: undefinedl; 40 keyboard events since agent start",
+      "time": "2026-12-28T03:20:13.653Z"
+    },
+    {
+      "id": "0147708f-fd40-4e52-a5c4-41f52355a4ca",
+      "deviceId": "cba02a9d-06c1-4b79-b497-3aba7f3c331e",
+      "type": "heartbeat",
+      "detail": "Keyboard Activity: undefinedk; 39 keyboard events since agent start",
+      "time": "2026-12-28T03:20:11.932Z"
+    },
+    {
+      "id": "679bc1aa-85ae-4960-b7dd-20de799376cd",
+      "deviceId": "cba02a9d-06c1-4b79-b497-3aba7f3c331e",
+      "type": "heartbeat",
+      "detail": "Keyboard Activity: undefinedk; 38 keyboard events since agent start",
+      "time": "2026-12-28T03:20:11.408Z"
+    },
+    {
+      "id": "ab7e2b13-e85a-4813-b134-4b90a098decb",
+      "deviceId": "cba02a9d-06c1-4b79-b497-3aba7f3c331e",
+      "type": "heartbeat",
+      "detail": "Keyboard Activity: undefinedKey.backspace; 37 keyboard events since agent start",
+      "time": "2026-12-28T03:19:55.900Z"
+    },
+    {
+      "id": "24bd3291-2872-4182-9f01-4e2febcdcb78",
+      "deviceId": "cba02a9d-06c1-4b79-b497-3aba7f3c331e",
+      "type": "heartbeat",
+      "detail": "Keyboard Activity: undefinedKey.space; 36 keyboard events since agent start",
+      "time": "2026-12-28T03:18:50.785Z"
+    },
+    {
+      "id": "061c3c55-20e5-4879-9043-e4b00d103ea7",
+      "deviceId": "cba02a9d-06c1-4b79-b497-3aba7f3c331e",
+      "type": "heartbeat",
+      "detail": "Keyboard Activity: undefinedKey.backspace; 35 keyboard events since agent start",
+      "time": "2026-12-28T03:18:49.238Z"
+    },
+    {
+      "id": "2da81352-4236-406f-8082-e456bfbb6b59",
+      "deviceId": "cba02a9d-06c1-4b79-b497-3aba7f3c331e",
+      "type": "heartbeat",
+      "detail": "Keyboard Activity: undefinedKey.backspace; 34 keyboard events since agent start",
+      "time": "2026-12-28T03:18:48.384Z"
+    },
+    {
+      "id": "daaf0f78-4061-4ff6-accc-60da904a84b1",
+      "deviceId": "cba02a9d-06c1-4b79-b497-3aba7f3c331e",
+      "type": "heartbeat",
+      "detail": "Keyboard Activity: undefinedKey.backspace; 29 keyboard events since agent start",
+      "time": "2026-12-28T03:18:47.829Z"
+    },
+    {
+      "id": "28b13bf2-d379-464c-981d-631ca12a6622",
+      "deviceId": "cba02a9d-06c1-4b79-b497-3aba7f3c331e",
+      "type": "heartbeat",
+      "detail": "Keyboard Activity: undefinedKey.backspace; 28 keyboard events since agent start",
+      "time": "2026-12-28T03:18:45.901Z"
+    },
+    {
+      "id": "896c6898-3eeb-488d-8b42-9834b1521c59",
+      "deviceId": "cba02a9d-06c1-4b79-b497-3aba7f3c331e",
+      "type": "heartbeat",
+      "detail": "Keyboard Activity: undefinedKey.backspace; 27 keyboard events since agent start",
+      "time": "2026-12-28T03:18:37.170Z"
+    },
+    {
+      "id": "db707317-5a25-44a8-8b84-0940176099f6",
+      "deviceId": "cba02a9d-06c1-4b79-b497-3aba7f3c331e",
+      "type": "heartbeat",
+      "detail": "Keyboard Activity: undefined3; 26 keyboard events since agent start",
+      "time": "2026-12-28T03:18:00.568Z"
+    },
+    {
+      "id": "07d80f21-2f95-4980-92bd-e4ebf73bc814",
+      "deviceId": "cba02a9d-06c1-4b79-b497-3aba7f3c331e",
+      "type": "heartbeat",
+      "detail": "Keyboard Activity: undefined1; 24 keyboard events since agent start",
+      "time": "2026-12-28T03:18:00.041Z"
+    },
+    {
+      "id": "acbad6d8-a5e4-4528-b9a4-09919be70f80",
+      "deviceId": "cba02a9d-06c1-4b79-b497-3aba7f3c331e",
+      "type": "heartbeat",
+      "detail": "Keyboard Activity: undefinedKey.enter; 23 keyboard events since agent start",
+      "time": "2026-12-28T03:17:50.122Z"
+    },
+    {
+      "id": "12230eac-a814-4781-96b7-e31db808b128",
+      "deviceId": "cba02a9d-06c1-4b79-b497-3aba7f3c331e",
+      "type": "heartbeat",
+      "detail": "Keyboard Activity: undefinedunknown; 8 keyboard events since agent start",
+      "time": "2026-12-28T03:15:27.628Z"
+    },
+    {
+      "id": "ce6f2ec8-01ed-44ae-872f-2f667e502c14",
+      "deviceId": "cba02a9d-06c1-4b79-b497-3aba7f3c331e",
+      "type": "heartbeat",
+      "detail": "Keyboard Activity: undefinedunknown; 7 keyboard events since agent start",
+      "time": "2026-12-28T03:15:21.081Z"
+    },
+    {
+      "id": "dd81417f-6395-4359-9625-fe45e00a368d",
+      "deviceId": "cba02a9d-06c1-4b79-b497-3aba7f3c331e",
+      "type": "heartbeat",
+      "detail": "Keyboard Activity: undefinedunknown; 6 keyboard events since agent start",
+      "time": "2026-12-28T03:15:10.114Z"
+    },
+    {
+      "id": "0491dd0c-eea2-4963-8650-ddc7275865b9",
+      "deviceId": "cba02a9d-06c1-4b79-b497-3aba7f3c331e",
+      "type": "heartbeat",
+      "detail": "Keyboard Activity: undefinedunknown; 5 keyboard events since agent start",
+      "time": "2026-12-28T03:15:09.164Z"
+    },
+    {
+      "id": "14b3ad13-68ec-4575-9102-fb9bf73a6812",
+      "deviceId": "cba02a9d-06c1-4b79-b497-3aba7f3c331e",
+      "type": "heartbeat",
+      "detail": "Keyboard Activity: undefinedunknown; 3 keyboard events since agent start",
+      "time": "2026-12-28T03:15:08.396Z"
+    },
+    {
+      "id": "f0429b8f-3b7a-494f-9fce-6979a41dcca7",
+      "deviceId": "cba02a9d-06c1-4b79-b497-3aba7f3c331e",
+      "type": "heartbeat",
+      "detail": "Keyboard Activity: undefinedunknown; 2 keyboard events since agent start",
+      "time": "2026-12-28T03:15:07.602Z"
+    },
+    {
+      "id": "1365e102-377e-4500-8ead-668dac460764",
+      "deviceId": "cba02a9d-06c1-4b79-b497-3aba7f3c331e",
+      "type": "heartbeat",
+      "detail": "Keyboard Activity: undefinedunknown; 1 keyboard events since agent start",
+      "time": "2026-12-28T03:14:03.998Z"
+    },
+    {
+      "id": "a3cabe81-391d-480b-a105-871c9365efbb",
+      "deviceId": "cba02a9d-06c1-4b79-b497-3aba7f3c331e",
+      "type": "heartbeat",
+      "detail": "Keyboard Activity: undefinedunknown; 497 keyboard events since agent start",
+      "time": "2026-12-28T03:13:51.381Z"
+    },
+    {
+      "id": "04d2f21c-d74c-42ee-9da1-c7463c486643",
+      "deviceId": "cba02a9d-06c1-4b79-b497-3aba7f3c331e",
+      "type": "heartbeat",
+      "detail": "Keyboard Activity: undefinedunknown; 494 keyboard events since agent start",
+      "time": "2026-12-28T03:13:50.857Z"
+    },
+    {
+      "id": "ad2703a3-73cd-4aaa-a5b0-6cc00a2ceb6a",
+      "deviceId": "cba02a9d-06c1-4b79-b497-3aba7f3c331e",
+      "type": "heartbeat",
+      "detail": "Keyboard Activity: undefinedunknown; 493 keyboard events since agent start",
+      "time": "2026-12-28T03:13:48.352Z"
+    },
+    {
+      "id": "ee8a59ec-e267-4291-9358-7c740ceafd07",
+      "deviceId": "cba02a9d-06c1-4b79-b497-3aba7f3c331e",
+      "type": "heartbeat",
+      "detail": "Keyboard Activity: undefinedunknown; 492 keyboard events since agent start",
+      "time": "2026-12-28T03:13:47.816Z"
+    },
+    {
+      "id": "f8223736-4bbf-45b8-ae10-86b411f736b0",
+      "deviceId": "cba02a9d-06c1-4b79-b497-3aba7f3c331e",
+      "type": "heartbeat",
+      "detail": "Keyboard Activity: undefinedunknown; 491 keyboard events since agent start",
+      "time": "2026-12-28T03:13:46.820Z"
+    },
+    {
+      "id": "b7e328df-540c-4f67-a355-302598a7ccb8",
+      "deviceId": "cba02a9d-06c1-4b79-b497-3aba7f3c331e",
+      "type": "heartbeat",
+      "detail": "Keyboard Activity: undefinedunknown; 489 keyboard events since agent start",
+      "time": "2026-12-28T03:13:46.285Z"
+    },
+    {
+      "id": "169b221f-faa4-4f65-a776-3691067584f1",
+      "deviceId": "cba02a9d-06c1-4b79-b497-3aba7f3c331e",
+      "type": "heartbeat",
+      "detail": "Keyboard Activity: undefinedunknown; 486 keyboard events since agent start",
+      "time": "2026-12-28T03:13:45.761Z"
+    },
+    {
+      "id": "add3b428-1bdc-40f0-a4b6-6ba0c4bd8b0e",
+      "deviceId": "cba02a9d-06c1-4b79-b497-3aba7f3c331e",
+      "type": "heartbeat",
+      "detail": "Keyboard Activity: undefinedunknown; 485 keyboard events since agent start",
+      "time": "2026-12-28T03:13:37.793Z"
+    },
+    {
+      "id": "1ab02a59-7185-4bee-a4be-5ca3764cb068",
+      "deviceId": "cba02a9d-06c1-4b79-b497-3aba7f3c331e",
+      "type": "heartbeat",
+      "detail": "Keyboard Activity: undefinedunknown; 482 keyboard events since agent start",
+      "time": "2026-12-28T03:13:37.270Z"
+    },
+    {
+      "id": "384133d4-032d-4dea-81cb-0cd4a566d657",
+      "deviceId": "cba02a9d-06c1-4b79-b497-3aba7f3c331e",
+      "type": "heartbeat",
+      "detail": "Keyboard Activity: undefinedunknown; 481 keyboard events since agent start",
+      "time": "2026-12-28T03:13:36.743Z"
+    },
+    {
+      "id": "cc2e301d-c2ae-4074-92fc-7ab0426d0ccc",
+      "deviceId": "cba02a9d-06c1-4b79-b497-3aba7f3c331e",
+      "type": "heartbeat",
+      "detail": "Keyboard Activity: undefinedunknown; 480 keyboard events since agent start",
+      "time": "2026-12-28T03:13:28.838Z"
+    },
+    {
+      "id": "bea4bcaf-9a3e-477f-b1f3-251d141b0aa1",
+      "deviceId": "cba02a9d-06c1-4b79-b497-3aba7f3c331e",
+      "type": "heartbeat",
+      "detail": "Keyboard Activity: undefinedunknown; 477 keyboard events since agent start",
+      "time": "2026-12-28T03:13:28.297Z"
+    },
+    {
+      "id": "45f0b33e-6655-4392-8ce0-dca04c83355d",
+      "deviceId": "cba02a9d-06c1-4b79-b497-3aba7f3c331e",
+      "type": "heartbeat",
+      "detail": "Keyboard Activity: undefinedunknown; 474 keyboard events since agent start",
+      "time": "2026-12-28T03:13:27.763Z"
+    },
+    {
+      "id": "3ba02caf-8350-41c6-b814-d1f681744ead",
+      "deviceId": "cba02a9d-06c1-4b79-b497-3aba7f3c331e",
+      "type": "heartbeat",
+      "detail": "Keyboard Activity: undefinedunknown; 473 keyboard events since agent start",
+      "time": "2026-12-28T03:13:27.225Z"
+    },
+    {
+      "id": "87bc1b5f-c6ad-4bb1-8db4-bbf6f056bad1",
+      "deviceId": "cba02a9d-06c1-4b79-b497-3aba7f3c331e",
+      "type": "heartbeat",
+      "detail": "Keyboard Activity: undefinedunknown; 464 keyboard events since agent start",
+      "time": "2026-12-28T03:13:26.536Z"
+    },
+    {
+      "id": "bc5aeb2d-6e77-4b47-b85b-00cffa93b830",
+      "deviceId": "cba02a9d-06c1-4b79-b497-3aba7f3c331e",
+      "type": "heartbeat",
+      "detail": "Keyboard Activity: undefinedunknown; 463 keyboard events since agent start",
+      "time": "2026-12-28T03:13:26.012Z"
+    },
+    {
+      "id": "e09dd65a-90f4-4e33-9222-d396b0d71dad",
+      "deviceId": "cba02a9d-06c1-4b79-b497-3aba7f3c331e",
+      "type": "heartbeat",
+      "detail": "Keyboard Activity: undefinedunknown; 459 keyboard events since agent start",
+      "time": "2026-12-28T03:13:25.491Z"
+    },
+    {
+      "id": "0a194b31-f248-426e-8bfd-fc55cd2507b1",
+      "deviceId": "cba02a9d-06c1-4b79-b497-3aba7f3c331e",
+      "type": "heartbeat",
+      "detail": "Keyboard Activity: undefinedunknown; 455 keyboard events since agent start",
+      "time": "2026-12-28T03:13:24.965Z"
+    },
+    {
+      "id": "6d825d8f-3b6a-4377-9b0a-20d35abb5cce",
+      "deviceId": "cba02a9d-06c1-4b79-b497-3aba7f3c331e",
+      "type": "heartbeat",
+      "detail": "Keyboard Activity: undefinedunknown; 454 keyboard events since agent start",
+      "time": "2026-12-28T03:13:08.270Z"
+    },
+    {
+      "id": "f02ae5c6-185f-4ca2-a50f-7363c6d1382b",
+      "deviceId": "cba02a9d-06c1-4b79-b497-3aba7f3c331e",
+      "type": "heartbeat",
+      "detail": "Keyboard Activity: undefinedunknown; 453 keyboard events since agent start",
+      "time": "2026-12-28T03:13:07.745Z"
+    },
+    {
+      "id": "f65285ed-1f4a-4b53-a818-4add34e3ab9c",
+      "deviceId": "cba02a9d-06c1-4b79-b497-3aba7f3c331e",
+      "type": "heartbeat",
+      "detail": "Keyboard Activity: undefinedunknown; 452 keyboard events since agent start",
+      "time": "2026-12-28T03:12:59.902Z"
+    },
+    {
+      "id": "6094dcdc-36d7-4377-9d78-d2dbf5cfd65c",
+      "deviceId": "cba02a9d-06c1-4b79-b497-3aba7f3c331e",
+      "type": "heartbeat",
+      "detail": "Keyboard Activity: undefinedunknown; 451 keyboard events since agent start",
+      "time": "2026-12-28T03:12:59.373Z"
+    },
+    {
+      "id": "17162244-9668-4d7c-bd8c-56c13f5e636e",
+      "deviceId": "cba02a9d-06c1-4b79-b497-3aba7f3c331e",
+      "type": "heartbeat",
+      "detail": "Keyboard Activity: undefinedunknown; 450 keyboard events since agent start",
+      "time": "2026-12-28T03:12:58.161Z"
+    },
+    {
+      "id": "0d458c24-1ff1-4db2-9876-c8b749fb104b",
+      "deviceId": "cba02a9d-06c1-4b79-b497-3aba7f3c331e",
+      "type": "heartbeat",
+      "detail": "Keyboard Activity: undefinedunknown; 449 keyboard events since agent start",
+      "time": "2026-12-28T03:12:57.636Z"
+    },
+    {
+      "id": "eb43f93a-3e52-433f-b543-a71aa3652454",
+      "deviceId": "cba02a9d-06c1-4b79-b497-3aba7f3c331e",
+      "type": "heartbeat",
+      "detail": "Keyboard Activity: undefinedunknown; 448 keyboard events since agent start",
+      "time": "2026-12-28T03:12:53.066Z"
+    },
+    {
+      "id": "5ce45694-afad-4a9b-a20e-7ae45f87bf28",
+      "deviceId": "cba02a9d-06c1-4b79-b497-3aba7f3c331e",
+      "type": "heartbeat",
+      "detail": "Keyboard Activity: undefinedunknown; 447 keyboard events since agent start",
+      "time": "2026-12-28T03:12:52.543Z"
+    },
+    {
+      "id": "463ab3bf-6ae6-4b3d-871e-7b56255a88c1",
+      "deviceId": "cba02a9d-06c1-4b79-b497-3aba7f3c331e",
+      "type": "heartbeat",
+      "detail": "Keyboard Activity: undefinedunknown; 444 keyboard events since agent start",
+      "time": "2026-12-28T03:12:51.996Z"
+    },
+    {
+      "id": "d356b46b-7c5b-4084-9958-f97d2b050379",
+      "deviceId": "cba02a9d-06c1-4b79-b497-3aba7f3c331e",
+      "type": "heartbeat",
+      "detail": "Keyboard Activity: undefinedunknown; 437 keyboard events since agent start",
+      "time": "2026-12-28T03:12:51.396Z"
+    },
+    {
+      "id": "5413b085-2b1a-4d4c-b065-accfa375cce3",
+      "deviceId": "cba02a9d-06c1-4b79-b497-3aba7f3c331e",
+      "type": "heartbeat",
+      "detail": "Keyboard Activity: undefinedunknown; 436 keyboard events since agent start",
+      "time": "2026-12-28T03:12:50.825Z"
+    },
+    {
+      "id": "b6dfb952-bab1-40e6-a427-707103e3247e",
+      "deviceId": "cba02a9d-06c1-4b79-b497-3aba7f3c331e",
+      "type": "heartbeat",
+      "detail": "Keyboard Activity: undefinedunknown; 431 keyboard events since agent start",
+      "time": "2026-12-28T03:12:50.230Z"
+    },
+    {
+      "id": "439624dd-e797-4b72-b61c-fdc31bac9756",
+      "deviceId": "cba02a9d-06c1-4b79-b497-3aba7f3c331e",
+      "type": "heartbeat",
+      "detail": "Keyboard Activity: undefinedunknown; 428 keyboard events since agent start",
+      "time": "2026-12-28T03:12:49.662Z"
+    },
+    {
+      "id": "8d5f16df-94ad-472b-9065-93cdc7ea1ece",
+      "deviceId": "cba02a9d-06c1-4b79-b497-3aba7f3c331e",
+      "type": "heartbeat",
+      "detail": "Keyboard Activity: undefinedunknown; 427 keyboard events since agent start",
+      "time": "2026-12-28T03:12:44.991Z"
+    },
+    {
+      "id": "882886ac-ecde-4728-bbcb-a26f1f3c0e93",
+      "deviceId": "cba02a9d-06c1-4b79-b497-3aba7f3c331e",
+      "type": "heartbeat",
+      "detail": "Keyboard Activity: undefinedunknown; 426 keyboard events since agent start",
+      "time": "2026-12-28T03:12:37.783Z"
+    },
+    {
+      "id": "a07aff0d-f7bc-411d-a8be-e7647583feec",
+      "deviceId": "cba02a9d-06c1-4b79-b497-3aba7f3c331e",
+      "type": "heartbeat",
+      "detail": "Keyboard Activity: undefinedunknown; 425 keyboard events since agent start",
+      "time": "2026-12-28T03:12:37.261Z"
+    },
+    {
+      "id": "e58e36be-a6d7-4279-aca7-f5df4a458aa4",
+      "deviceId": "cba02a9d-06c1-4b79-b497-3aba7f3c331e",
+      "type": "heartbeat",
+      "detail": "Keyboard Activity: undefinedunknown; 424 keyboard events since agent start",
+      "time": "2026-12-28T03:12:36.740Z"
+    },
+    {
+      "id": "4569cf33-4e0a-4e04-8eff-237758f41d9c",
+      "deviceId": "cba02a9d-06c1-4b79-b497-3aba7f3c331e",
+      "type": "heartbeat",
+      "detail": "Keyboard Activity: undefinedunknown; 423 keyboard events since agent start",
+      "time": "2026-12-28T03:12:21.417Z"
+    },
+    {
+      "id": "f39b7b32-9230-4f19-bc7e-a7d90cd23ce9",
+      "deviceId": "cba02a9d-06c1-4b79-b497-3aba7f3c331e",
+      "type": "heartbeat",
+      "detail": "Keyboard Activity: undefinedunknown; 422 keyboard events since agent start",
+      "time": "2026-12-28T03:12:20.895Z"
+    },
+    {
+      "id": "b83b8726-5013-476a-96b5-e646da1913c0",
+      "deviceId": "cba02a9d-06c1-4b79-b497-3aba7f3c331e",
+      "type": "heartbeat",
+      "detail": "Keyboard Activity: undefinedunknown; 421 keyboard events since agent start",
+      "time": "2026-12-28T03:12:20.371Z"
+    },
+    {
+      "id": "d3c24dc9-591b-43ae-8cd1-eb006abe9ede",
+      "deviceId": "cba02a9d-06c1-4b79-b497-3aba7f3c331e",
+      "type": "heartbeat",
+      "detail": "Keyboard Activity: undefinedunknown; 420 keyboard events since agent start",
+      "time": "2026-12-28T03:12:03.134Z"
+    },
+    {
+      "id": "07f70b86-64c8-41b0-8c1c-aa5acf0fac4b",
+      "deviceId": "cba02a9d-06c1-4b79-b497-3aba7f3c331e",
+      "type": "heartbeat",
+      "detail": "Keyboard Activity: undefinedunknown; 419 keyboard events since agent start",
+      "time": "2026-12-28T03:12:02.594Z"
+    },
+    {
+      "id": "db5c7026-d454-419b-8468-503d37e3adbe",
+      "deviceId": "cba02a9d-06c1-4b79-b497-3aba7f3c331e",
+      "type": "heartbeat",
+      "detail": "Keyboard Activity: undefinedunknown; 414 keyboard events since agent start",
+      "time": "2026-12-28T03:12:02.065Z"
+    },
+    {
+      "id": "cc46ec40-af03-41e9-8d11-3cd37bb38d3b",
+      "deviceId": "cba02a9d-06c1-4b79-b497-3aba7f3c331e",
+      "type": "heartbeat",
+      "detail": "Keyboard Activity: undefinedunknown; 413 keyboard events since agent start",
+      "time": "2026-12-28T03:11:50.344Z"
+    },
+    {
+      "id": "5bb4b0c4-7734-4ce0-ac96-ef17a218ecb3",
+      "deviceId": "cba02a9d-06c1-4b79-b497-3aba7f3c331e",
+      "type": "heartbeat",
+      "detail": "Keyboard Activity: undefinedunknown; 412 keyboard events since agent start",
+      "time": "2026-12-28T03:11:43.294Z"
+    },
+    {
+      "id": "8b6528df-caec-45bb-8713-acabbd9f7e33",
+      "deviceId": "cba02a9d-06c1-4b79-b497-3aba7f3c331e",
+      "type": "heartbeat",
+      "detail": "Keyboard Activity: undefinedunknown; 411 keyboard events since agent start",
+      "time": "2026-12-28T03:11:42.770Z"
+    },
+    {
+      "id": "f1e826f7-d02f-4581-8590-7d5dfa953516",
+      "deviceId": "cba02a9d-06c1-4b79-b497-3aba7f3c331e",
+      "type": "heartbeat",
+      "detail": "Keyboard Activity: undefinedunknown; 410 keyboard events since agent start",
+      "time": "2026-12-28T03:11:42.236Z"
+    },
+    {
+      "id": "28a407c3-cf2b-4f54-a17c-f08490f56c41",
+      "deviceId": "cba02a9d-06c1-4b79-b497-3aba7f3c331e",
+      "type": "heartbeat",
+      "detail": "Keyboard Activity: undefinedunknown; 407 keyboard events since agent start",
+      "time": "2026-12-28T03:11:41.702Z"
+    },
+    {
+      "id": "d6b880e9-78e0-4736-bc0e-110fbe8ffd5a",
+      "deviceId": "cba02a9d-06c1-4b79-b497-3aba7f3c331e",
+      "type": "heartbeat",
+      "detail": "Keyboard Activity: undefinedunknown; 405 keyboard events since agent start",
+      "time": "2026-12-28T03:11:41.174Z"
+    },
+    {
+      "id": "d5eb2658-af8c-492d-9e07-7ac0e7a420d7",
+      "deviceId": "cba02a9d-06c1-4b79-b497-3aba7f3c331e",
+      "type": "heartbeat",
+      "detail": "Keyboard Activity: undefinedunknown; 404 keyboard events since agent start",
+      "time": "2026-12-28T03:11:40.596Z"
+    },
+    {
+      "id": "2791247c-4cde-48d9-8723-8f63e6748e12",
+      "deviceId": "cba02a9d-06c1-4b79-b497-3aba7f3c331e",
+      "type": "heartbeat",
+      "detail": "Keyboard Activity: undefinedunknown; 403 keyboard events since agent start",
+      "time": "2026-12-28T03:11:40.070Z"
+    },
+    {
+      "id": "d7ab9c49-b698-49ff-9cc8-eb60562728b7",
+      "deviceId": "cba02a9d-06c1-4b79-b497-3aba7f3c331e",
+      "type": "heartbeat",
+      "detail": "Keyboard Activity: undefinedunknown; 402 keyboard events since agent start",
+      "time": "2026-12-28T03:11:39.548Z"
+    },
+    {
+      "id": "27391585-2672-485d-b123-e1d5e8291443",
+      "deviceId": "cba02a9d-06c1-4b79-b497-3aba7f3c331e",
+      "type": "heartbeat",
+      "detail": "Keyboard Activity: undefinedunknown; 400 keyboard events since agent start",
+      "time": "2026-12-28T03:11:39.025Z"
+    },
+    {
+      "id": "5e506f4c-4ed7-4968-a6e6-ee029ac95bbd",
+      "deviceId": "cba02a9d-06c1-4b79-b497-3aba7f3c331e",
+      "type": "heartbeat",
+      "detail": "Keyboard Activity: undefinedunknown; 398 keyboard events since agent start",
+      "time": "2026-12-28T03:11:38.500Z"
+    },
+    {
+      "id": "9c118917-79e0-4822-ac24-7c5c4c6cf99b",
+      "deviceId": "cba02a9d-06c1-4b79-b497-3aba7f3c331e",
+      "type": "heartbeat",
+      "detail": "Keyboard Activity: undefinedunknown; 396 keyboard events since agent start",
+      "time": "2026-12-28T03:11:37.977Z"
+    },
+    {
+      "id": "f1269a24-c400-48af-b1c3-ddec8e285b18",
+      "deviceId": "cba02a9d-06c1-4b79-b497-3aba7f3c331e",
+      "type": "heartbeat",
+      "detail": "Keyboard Activity: undefinedunknown; 395 keyboard events since agent start",
+      "time": "2026-12-28T03:11:37.453Z"
+    },
+    {
+      "id": "9fd2d883-6880-4bc7-8ce8-649fd15ce916",
+      "deviceId": "cba02a9d-06c1-4b79-b497-3aba7f3c331e",
+      "type": "heartbeat",
+      "detail": "Keyboard Activity: undefinedunknown; 394 keyboard events since agent start",
+      "time": "2026-12-28T03:11:36.843Z"
+    },
+    {
+      "id": "e00fc512-853a-44d5-8cfd-078f3ee74494",
+      "deviceId": "cba02a9d-06c1-4b79-b497-3aba7f3c331e",
+      "type": "heartbeat",
+      "detail": "Keyboard Activity: undefinedunknown; 393 keyboard events since agent start",
+      "time": "2026-12-28T03:11:35.927Z"
+    },
+    {
+      "id": "d38728a1-7560-49ff-aeaf-6662b60b3f59",
+      "deviceId": "cba02a9d-06c1-4b79-b497-3aba7f3c331e",
+      "type": "heartbeat",
+      "detail": "Keyboard Activity: undefinedunknown; 392 keyboard events since agent start",
+      "time": "2026-12-28T03:11:35.403Z"
+    },
+    {
+      "id": "ea07c36f-dc56-4218-833a-6a5ce46c0953",
+      "deviceId": "cba02a9d-06c1-4b79-b497-3aba7f3c331e",
+      "type": "heartbeat",
+      "detail": "Keyboard Activity: undefinedunknown; 391 keyboard events since agent start",
+      "time": "2026-12-28T03:11:34.879Z"
+    },
+    {
+      "id": "a8b14df7-1e0f-4813-acb7-7f15bcb7d03e",
+      "deviceId": "cba02a9d-06c1-4b79-b497-3aba7f3c331e",
+      "type": "heartbeat",
+      "detail": "Keyboard Activity: undefinedunknown; 390 keyboard events since agent start",
+      "time": "2026-12-28T03:11:34.265Z"
+    },
+    {
+      "id": "7536a715-3a01-41b5-9dfc-3498336a6a97",
+      "deviceId": "cba02a9d-06c1-4b79-b497-3aba7f3c331e",
+      "type": "heartbeat",
+      "detail": "Keyboard Activity: undefinedunknown; 389 keyboard events since agent start",
+      "time": "2026-12-28T03:11:33.523Z"
+    },
+    {
+      "id": "03f27e5d-0feb-4b1c-86f0-d54d88beb569",
+      "deviceId": "cba02a9d-06c1-4b79-b497-3aba7f3c331e",
+      "type": "heartbeat",
+      "detail": "Keyboard Activity: undefinedunknown; 387 keyboard events since agent start",
+      "time": "2026-12-28T03:11:32.994Z"
+    },
+    {
+      "id": "b2f8c267-7070-4705-a314-34e92bfac84d",
+      "deviceId": "cba02a9d-06c1-4b79-b497-3aba7f3c331e",
+      "type": "heartbeat",
+      "detail": "Keyboard Activity: undefinedunknown; 386 keyboard events since agent start",
+      "time": "2026-12-28T03:11:32.464Z"
+    },
+    {
+      "id": "c4fdecdf-9380-4040-a2c1-066f5b37650d",
+      "deviceId": "cba02a9d-06c1-4b79-b497-3aba7f3c331e",
+      "type": "heartbeat",
+      "detail": "Keyboard Activity: undefinedunknown; 385 keyboard events since agent start",
+      "time": "2026-12-28T03:11:31.941Z"
+    },
+    {
+      "id": "d9794e9b-59b9-4bc3-bcb5-6c97248f3257",
+      "deviceId": "cba02a9d-06c1-4b79-b497-3aba7f3c331e",
+      "type": "heartbeat",
+      "detail": "Keyboard Activity: undefinedunknown; 384 keyboard events since agent start",
+      "time": "2026-12-28T03:11:28.623Z"
+    },
+    {
+      "id": "2018c0c4-dbec-470c-8f83-91c7d7e5cae0",
+      "deviceId": "cba02a9d-06c1-4b79-b497-3aba7f3c331e",
+      "type": "heartbeat",
+      "detail": "Keyboard Activity: undefinedunknown; 382 keyboard events since agent start",
+      "time": "2026-12-28T03:11:28.097Z"
+    },
+    {
+      "id": "a353ea64-8285-4cb3-8651-6539d7be9d10",
+      "deviceId": "cba02a9d-06c1-4b79-b497-3aba7f3c331e",
+      "type": "heartbeat",
+      "detail": "Keyboard Activity: undefinedunknown; 380 keyboard events since agent start",
+      "time": "2026-12-28T03:11:27.572Z"
+    },
+    {
+      "id": "79abe292-48f8-4a6e-b80e-5d9c09810bd0",
+      "deviceId": "cba02a9d-06c1-4b79-b497-3aba7f3c331e",
+      "type": "heartbeat",
+      "detail": "Keyboard Activity: undefinedunknown; 379 keyboard events since agent start",
+      "time": "2026-12-28T03:11:27.044Z"
+    },
+    {
+      "id": "745adc64-0bae-441c-8893-3875b306aad3",
+      "deviceId": "cba02a9d-06c1-4b79-b497-3aba7f3c331e",
+      "type": "heartbeat",
+      "detail": "Keyboard Activity: undefinedunknown; 377 keyboard events since agent start",
+      "time": "2026-12-28T03:11:26.519Z"
+    },
+    {
+      "id": "a9a1c6f7-fae6-48fb-9f33-922da34c8b35",
+      "deviceId": "cba02a9d-06c1-4b79-b497-3aba7f3c331e",
+      "type": "heartbeat",
+      "detail": "Keyboard Activity: undefinedunknown; 375 keyboard events since agent start",
+      "time": "2026-12-28T03:11:25.994Z"
+    },
+    {
+      "id": "ff20dbee-8371-4640-bab4-77e1208cddf5",
+      "deviceId": "cba02a9d-06c1-4b79-b497-3aba7f3c331e",
+      "type": "heartbeat",
+      "detail": "Keyboard Activity: undefinedunknown; 374 keyboard events since agent start",
+      "time": "2026-12-28T03:11:25.469Z"
+    },
+    {
+      "id": "474f3dc5-a976-4e79-83f5-a5d5dcd5daf7",
+      "deviceId": "cba02a9d-06c1-4b79-b497-3aba7f3c331e",
+      "type": "heartbeat",
+      "detail": "Keyboard Activity: undefinedunknown; 372 keyboard events since agent start",
+      "time": "2026-12-28T03:11:24.940Z"
+    },
+    {
+      "id": "c0249127-37a7-445c-8c57-eb4fe937b1df",
+      "deviceId": "cba02a9d-06c1-4b79-b497-3aba7f3c331e",
+      "type": "heartbeat",
+      "detail": "Keyboard Activity: undefinedunknown; 371 keyboard events since agent start",
+      "time": "2026-12-28T03:11:24.413Z"
+    },
+    {
+      "id": "ccac74b8-da97-4012-b956-304941410f30",
+      "deviceId": "cba02a9d-06c1-4b79-b497-3aba7f3c331e",
+      "type": "heartbeat",
+      "detail": "Keyboard Activity: undefinedunknown; 368 keyboard events since agent start",
+      "time": "2026-12-28T03:11:23.877Z"
+    },
+    {
+      "id": "abe46757-5857-4153-b2d6-015eb470a138",
+      "deviceId": "cba02a9d-06c1-4b79-b497-3aba7f3c331e",
+      "type": "heartbeat",
+      "detail": "Keyboard Activity: undefinedunknown; 367 keyboard events since agent start",
+      "time": "2026-12-28T03:11:23.351Z"
+    },
+    {
+      "id": "67d1af20-56f4-4229-bb18-abfb46f3dda8",
+      "deviceId": "cba02a9d-06c1-4b79-b497-3aba7f3c331e",
+      "type": "heartbeat",
+      "detail": "Keyboard Activity: undefinedunknown; 365 keyboard events since agent start",
+      "time": "2026-12-28T03:11:22.826Z"
+    },
+    {
+      "id": "5c3eb562-4bce-4f82-b7d5-e4491eb28227",
+      "deviceId": "cba02a9d-06c1-4b79-b497-3aba7f3c331e",
+      "type": "heartbeat",
+      "detail": "Keyboard Activity: undefinedunknown; 364 keyboard events since agent start",
+      "time": "2026-12-28T03:11:22.302Z"
+    },
+    {
+      "id": "bef9a11e-a312-429b-b290-56dca8e7382a",
+      "deviceId": "cba02a9d-06c1-4b79-b497-3aba7f3c331e",
+      "type": "heartbeat",
+      "detail": "Keyboard Activity: undefinedunknown; 361 keyboard events since agent start",
+      "time": "2026-12-28T03:11:21.779Z"
+    },
+    {
+      "id": "99ba5a37-ff76-4dfb-afa9-6e42a92a6f08",
+      "deviceId": "cba02a9d-06c1-4b79-b497-3aba7f3c331e",
+      "type": "heartbeat",
+      "detail": "Keyboard Activity: undefinedunknown; 360 keyboard events since agent start",
+      "time": "2026-12-28T03:11:21.247Z"
+    },
+    {
+      "id": "1acee4c7-f79b-4c68-a2ce-b8aba4af7f70",
+      "deviceId": "cba02a9d-06c1-4b79-b497-3aba7f3c331e",
+      "type": "heartbeat",
+      "detail": "Keyboard Activity: undefinedunknown; 357 keyboard events since agent start",
+      "time": "2026-12-28T03:11:20.707Z"
+    },
+    {
+      "id": "6731bf83-5d52-4311-882a-a32d31f95900",
+      "deviceId": "cba02a9d-06c1-4b79-b497-3aba7f3c331e",
+      "type": "heartbeat",
+      "detail": "Keyboard Activity: undefinedunknown; 356 keyboard events since agent start",
+      "time": "2026-12-28T03:11:20.179Z"
+    },
+    {
+      "id": "9b32b8cb-2282-4d1e-8737-08400d46cf9e",
+      "deviceId": "cba02a9d-06c1-4b79-b497-3aba7f3c331e",
+      "type": "heartbeat",
+      "detail": "Keyboard Activity: undefinedunknown; 355 keyboard events since agent start",
+      "time": "2026-12-28T03:11:19.569Z"
+    },
+    {
+      "id": "bb5ff8bd-9204-4145-8823-2f5617c4f0e4",
+      "deviceId": "cba02a9d-06c1-4b79-b497-3aba7f3c331e",
+      "type": "heartbeat",
+      "detail": "Keyboard Activity: undefinedunknown; 353 keyboard events since agent start",
+      "time": "2026-12-28T03:11:19.045Z"
+    },
+    {
+      "id": "44090568-3a39-4ae3-9791-1d449504710a",
+      "deviceId": "cba02a9d-06c1-4b79-b497-3aba7f3c331e",
+      "type": "heartbeat",
+      "detail": "Keyboard Activity: undefinedunknown; 352 keyboard events since agent start",
+      "time": "2026-12-28T03:11:18.518Z"
+    },
+    {
+      "id": "4297a4d3-6f4e-4457-aa0a-9cd1b231310c",
+      "deviceId": "cba02a9d-06c1-4b79-b497-3aba7f3c331e",
+      "type": "heartbeat",
+      "detail": "Keyboard Activity: undefinedunknown; 351 keyboard events since agent start",
+      "time": "2026-12-28T03:11:17.992Z"
+    },
+    {
+      "id": "7ba63734-fd0a-4ea9-8268-ebc3c8624b4f",
+      "deviceId": "cba02a9d-06c1-4b79-b497-3aba7f3c331e",
+      "type": "heartbeat",
+      "detail": "Keyboard Activity: undefinedunknown; 350 keyboard events since agent start",
+      "time": "2026-12-28T03:11:17.114Z"
+    },
+    {
+      "id": "68ad6b38-27da-4532-aafd-42b25f6966c5",
+      "deviceId": "cba02a9d-06c1-4b79-b497-3aba7f3c331e",
+      "type": "heartbeat",
+      "detail": "Keyboard Activity: undefinedunknown; 349 keyboard events since agent start",
+      "time": "2026-12-28T03:11:16.590Z"
+    },
+    {
+      "id": "34fae5e3-c6ad-48e0-aa7b-64a54c716be1",
+      "deviceId": "cba02a9d-06c1-4b79-b497-3aba7f3c331e",
+      "type": "heartbeat",
+      "detail": "Keyboard Activity: undefinedunknown; 347 keyboard events since agent start",
+      "time": "2026-12-28T03:11:16.067Z"
+    },
+    {
+      "id": "75df5e12-1c80-4519-87d6-cb13daff8630",
+      "deviceId": "cba02a9d-06c1-4b79-b497-3aba7f3c331e",
+      "type": "heartbeat",
+      "detail": "Keyboard Activity: undefinedunknown; 346 keyboard events since agent start",
+      "time": "2026-12-28T03:11:15.541Z"
+    },
+    {
+      "id": "41753fb2-3516-43f5-94ec-e1e09e77bd9f",
+      "deviceId": "cba02a9d-06c1-4b79-b497-3aba7f3c331e",
+      "type": "heartbeat",
+      "detail": "Keyboard Activity: undefinedunknown; 339 keyboard events since agent start",
+      "time": "2026-12-28T03:11:15.011Z"
+    },
+    {
+      "id": "2216e4f2-a3d3-4864-ac5f-36805763d518",
+      "deviceId": "cba02a9d-06c1-4b79-b497-3aba7f3c331e",
+      "type": "heartbeat",
+      "detail": "Keyboard Activity: undefinedunknown; 336 keyboard events since agent start",
+      "time": "2026-12-28T03:11:14.377Z"
+    },
+    {
+      "id": "239a53d9-2b74-4e04-90ee-efb94ab846eb",
+      "deviceId": "cba02a9d-06c1-4b79-b497-3aba7f3c331e",
+      "type": "heartbeat",
+      "detail": "Keyboard Activity: undefinedunknown; 335 keyboard events since agent start",
+      "time": "2026-12-28T03:11:11.893Z"
+    },
+    {
+      "id": "57c56edf-a614-4c49-8650-27f69dd2ee72",
+      "deviceId": "cba02a9d-06c1-4b79-b497-3aba7f3c331e",
+      "type": "heartbeat",
+      "detail": "Keyboard Activity: undefinedunknown; 333 keyboard events since agent start",
+      "time": "2026-12-28T03:11:11.370Z"
+    },
+    {
+      "id": "fbfbd6f8-3314-42b5-ab51-fc233d39442a",
+      "deviceId": "cba02a9d-06c1-4b79-b497-3aba7f3c331e",
+      "type": "heartbeat",
+      "detail": "Keyboard Activity: undefinedunknown; 332 keyboard events since agent start",
+      "time": "2026-12-28T03:11:10.753Z"
+    },
+    {
+      "id": "739dbe77-2dc8-4ed4-a7fc-433cf74b4fa7",
+      "deviceId": "cba02a9d-06c1-4b79-b497-3aba7f3c331e",
+      "type": "heartbeat",
+      "detail": "Keyboard Activity: undefinedunknown; 330 keyboard events since agent start",
+      "time": "2026-12-28T03:11:10.229Z"
+    },
+    {
+      "id": "f68ae1c0-f963-401a-a910-705caaa3bc79",
+      "deviceId": "cba02a9d-06c1-4b79-b497-3aba7f3c331e",
+      "type": "heartbeat",
+      "detail": "Keyboard Activity: undefinedunknown; 328 keyboard events since agent start",
+      "time": "2026-12-28T03:11:09.700Z"
+    },
+    {
+      "id": "47083ce8-f2d6-4904-9e7e-73d4a049a498",
+      "deviceId": "cba02a9d-06c1-4b79-b497-3aba7f3c331e",
+      "type": "heartbeat",
+      "detail": "Keyboard Activity: undefinedunknown; 326 keyboard events since agent start",
+      "time": "2026-12-28T03:11:09.122Z"
+    },
+    {
+      "id": "6129efa2-5896-4ab8-98dd-3cdb2b7c127d",
+      "deviceId": "cba02a9d-06c1-4b79-b497-3aba7f3c331e",
+      "type": "heartbeat",
+      "detail": "Keyboard Activity: undefinedunknown; 323 keyboard events since agent start",
+      "time": "2026-12-28T03:11:08.593Z"
+    },
+    {
+      "id": "c2f645ca-7bcf-4a18-aef6-5381efc0dd34",
+      "deviceId": "cba02a9d-06c1-4b79-b497-3aba7f3c331e",
+      "type": "heartbeat",
+      "detail": "Keyboard Activity: undefinedunknown; 322 keyboard events since agent start",
+      "time": "2026-12-28T03:11:08.066Z"
+    },
+    {
+      "id": "f264d68f-4968-4a7b-bb40-3b1c1275c71e",
+      "deviceId": "cba02a9d-06c1-4b79-b497-3aba7f3c331e",
+      "type": "heartbeat",
+      "detail": "Keyboard Activity: undefinedunknown; 319 keyboard events since agent start",
+      "time": "2026-12-28T03:11:07.533Z"
+    },
+    {
+      "id": "496e0bc1-2330-4efa-9976-70dfcaee856b",
+      "deviceId": "cba02a9d-06c1-4b79-b497-3aba7f3c331e",
+      "type": "heartbeat",
+      "detail": "Keyboard Activity: undefinedunknown; 316 keyboard events since agent start",
+      "time": "2026-12-28T03:11:07.006Z"
+    },
+    {
+      "id": "1bf14cb3-e324-4466-9540-56052a50b620",
+      "deviceId": "cba02a9d-06c1-4b79-b497-3aba7f3c331e",
+      "type": "heartbeat",
+      "detail": "Keyboard Activity: undefinedunknown; 315 keyboard events since agent start",
+      "time": "2026-12-28T03:11:06.483Z"
+    },
+    {
+      "id": "53740469-3429-41e5-8d83-d3e462b6cb3a",
+      "deviceId": "cba02a9d-06c1-4b79-b497-3aba7f3c331e",
+      "type": "heartbeat",
+      "detail": "Keyboard Activity: undefinedunknown; 313 keyboard events since agent start",
+      "time": "2026-12-28T03:11:05.957Z"
+    },
+    {
+      "id": "ff617d19-3f80-4f36-88d5-65388014540d",
+      "deviceId": "cba02a9d-06c1-4b79-b497-3aba7f3c331e",
+      "type": "heartbeat",
+      "detail": "Keyboard Activity: undefinedunknown; 311 keyboard events since agent start",
+      "time": "2026-12-28T03:11:05.434Z"
+    },
+    {
+      "id": "b3de0ed3-30dd-4636-bbbf-16a564449b03",
+      "deviceId": "cba02a9d-06c1-4b79-b497-3aba7f3c331e",
+      "type": "heartbeat",
+      "detail": "Keyboard Activity: undefinedunknown; 309 keyboard events since agent start",
+      "time": "2026-12-28T03:11:04.906Z"
+    },
+    {
+      "id": "f8b20ce5-e7c6-4caf-9862-667c48402e81",
+      "deviceId": "cba02a9d-06c1-4b79-b497-3aba7f3c331e",
+      "type": "heartbeat",
+      "detail": "Keyboard Activity: undefinedunknown; 307 keyboard events since agent start",
+      "time": "2026-12-28T03:11:04.349Z"
+    },
+    {
+      "id": "f1baae7c-c683-43f8-903b-e00c954a76db",
+      "deviceId": "cba02a9d-06c1-4b79-b497-3aba7f3c331e",
+      "type": "heartbeat",
+      "detail": "Keyboard Activity: undefinedunknown; 305 keyboard events since agent start",
+      "time": "2026-12-28T03:11:03.827Z"
+    },
+    {
+      "id": "003d07aa-07cf-4752-a3b7-956b1413dbae",
+      "deviceId": "cba02a9d-06c1-4b79-b497-3aba7f3c331e",
+      "type": "heartbeat",
+      "detail": "Keyboard Activity: undefinedunknown; 304 keyboard events since agent start",
+      "time": "2026-12-28T03:10:47.963Z"
+    },
+    {
+      "id": "d667ef6d-095e-4e2a-bd0f-f984fdb7116c",
+      "deviceId": "cba02a9d-06c1-4b79-b497-3aba7f3c331e",
+      "type": "heartbeat",
+      "detail": "Keyboard Activity: undefinedunknown; 303 keyboard events since agent start",
+      "time": "2026-12-28T03:10:47.429Z"
+    },
+    {
+      "id": "a90a4a46-4a9a-4011-a518-c93eab28890a",
+      "deviceId": "cba02a9d-06c1-4b79-b497-3aba7f3c331e",
+      "type": "heartbeat",
+      "detail": "Keyboard Activity: undefinedunknown; 302 keyboard events since agent start",
+      "time": "2026-12-28T03:10:46.905Z"
+    },
+    {
+      "id": "37e5faaa-05ad-4325-8915-87707baf3491",
+      "deviceId": "cba02a9d-06c1-4b79-b497-3aba7f3c331e",
+      "type": "heartbeat",
+      "detail": "Keyboard Activity: undefinedunknown; 300 keyboard events since agent start",
+      "time": "2026-12-28T03:10:46.382Z"
+    },
+    {
+      "id": "7351cb15-19f2-4d68-a2b8-945c0f8550bd",
+      "deviceId": "cba02a9d-06c1-4b79-b497-3aba7f3c331e",
+      "type": "heartbeat",
+      "detail": "Keyboard Activity: undefinedunknown; 298 keyboard events since agent start",
+      "time": "2026-12-28T03:10:45.858Z"
+    },
+    {
+      "id": "df178765-f8cb-4285-bf26-09f9adf5ee44",
+      "deviceId": "cba02a9d-06c1-4b79-b497-3aba7f3c331e",
+      "type": "heartbeat",
+      "detail": "Keyboard Activity: undefinedunknown; 295 keyboard events since agent start",
+      "time": "2026-12-28T03:10:45.330Z"
+    },
+    {
+      "id": "b97ccc00-f5e3-4ad4-bf02-5ea0d11d8fa8",
+      "deviceId": "cba02a9d-06c1-4b79-b497-3aba7f3c331e",
+      "type": "heartbeat",
+      "detail": "Keyboard Activity: undefinedunknown; 294 keyboard events since agent start",
+      "time": "2026-12-28T03:10:44.773Z"
+    },
+    {
+      "id": "d524c2d8-907a-4bc3-8fa0-7177981f2121",
+      "deviceId": "cba02a9d-06c1-4b79-b497-3aba7f3c331e",
+      "type": "heartbeat",
+      "detail": "Keyboard Activity: undefinedunknown; 293 keyboard events since agent start",
+      "time": "2026-12-28T03:10:44.212Z"
+    },
+    {
+      "id": "b1009038-5eb7-4b82-b034-5d85b8535cbf",
+      "deviceId": "cba02a9d-06c1-4b79-b497-3aba7f3c331e",
+      "type": "heartbeat",
+      "detail": "Keyboard Activity: undefinedunknown; 292 keyboard events since agent start",
+      "time": "2026-12-28T03:10:43.456Z"
+    },
+    {
+      "id": "71de67c3-cc0b-48a6-9378-9ce6647b2794",
+      "deviceId": "cba02a9d-06c1-4b79-b497-3aba7f3c331e",
+      "type": "heartbeat",
+      "detail": "Keyboard Activity: undefinedunknown; 291 keyboard events since agent start",
+      "time": "2026-12-28T03:10:42.930Z"
+    },
+    {
+      "id": "b9a50e3e-e89e-4591-a9b0-780d642961b9",
+      "deviceId": "cba02a9d-06c1-4b79-b497-3aba7f3c331e",
+      "type": "heartbeat",
+      "detail": "Keyboard Activity: undefinedunknown; 289 keyboard events since agent start",
+      "time": "2026-12-28T03:10:42.362Z"
+    },
+    {
+      "id": "ac39ffb2-5725-490b-850f-4c6cbb5e57f2",
+      "deviceId": "cba02a9d-06c1-4b79-b497-3aba7f3c331e",
+      "type": "heartbeat",
+      "detail": "Keyboard Activity: undefinedunknown; 287 keyboard events since agent start",
+      "time": "2026-12-28T03:10:41.826Z"
+    },
+    {
+      "id": "eacd0981-cd22-4361-bc07-f1364cd60710",
+      "deviceId": "cba02a9d-06c1-4b79-b497-3aba7f3c331e",
+      "type": "heartbeat",
+      "detail": "Keyboard Activity: undefinedunknown; 285 keyboard events since agent start",
+      "time": "2026-12-28T03:10:41.301Z"
+    },
+    {
+      "id": "9c35ea54-2797-4bac-839c-d4a334511633",
+      "deviceId": "cba02a9d-06c1-4b79-b497-3aba7f3c331e",
+      "type": "heartbeat",
+      "detail": "Keyboard Activity: undefinedunknown; 284 keyboard events since agent start",
+      "time": "2026-12-28T03:10:40.740Z"
+    },
+    {
+      "id": "612579b0-4ead-438b-9ac1-6b4936ea9993",
+      "deviceId": "cba02a9d-06c1-4b79-b497-3aba7f3c331e",
+      "type": "heartbeat",
+      "detail": "Keyboard Activity: undefinedunknown; 281 keyboard events since agent start",
+      "time": "2026-12-28T03:10:40.211Z"
+    },
+    {
+      "id": "98c3ff48-72f5-4cca-8102-5abacc8cddec",
+      "deviceId": "cba02a9d-06c1-4b79-b497-3aba7f3c331e",
+      "type": "heartbeat",
+      "detail": "Keyboard Activity: undefinedunknown; 279 keyboard events since agent start",
+      "time": "2026-12-28T03:10:39.643Z"
+    },
+    {
+      "id": "24a9c2c2-0d8f-4887-8927-40286af3abbb",
+      "deviceId": "cba02a9d-06c1-4b79-b497-3aba7f3c331e",
+      "type": "heartbeat",
+      "detail": "Keyboard Activity: undefinedunknown; 277 keyboard events since agent start",
+      "time": "2026-12-28T03:10:39.119Z"
+    },
+    {
+      "id": "27e727a0-f316-4655-ac70-ab7eb846f564",
+      "deviceId": "cba02a9d-06c1-4b79-b497-3aba7f3c331e",
+      "type": "heartbeat",
+      "detail": "Keyboard Activity: undefinedunknown; 274 keyboard events since agent start",
+      "time": "2026-12-28T03:10:38.595Z"
+    },
+    {
+      "id": "512db464-b551-44d0-a11c-467b318c5ce1",
+      "deviceId": "cba02a9d-06c1-4b79-b497-3aba7f3c331e",
+      "type": "heartbeat",
+      "detail": "Keyboard Activity: undefinedunknown; 272 keyboard events since agent start",
+      "time": "2026-12-28T03:10:38.072Z"
+    },
+    {
+      "id": "7c18d7db-d4ab-4350-8ef0-b388173281ea",
+      "deviceId": "cba02a9d-06c1-4b79-b497-3aba7f3c331e",
+      "type": "heartbeat",
+      "detail": "Keyboard Activity: undefinedunknown; 270 keyboard events since agent start",
+      "time": "2026-12-28T03:10:37.477Z"
+    },
+    {
+      "id": "87e271e2-a8d1-44ce-83ec-3ef65673cdbc",
+      "deviceId": "cba02a9d-06c1-4b79-b497-3aba7f3c331e",
+      "type": "heartbeat",
+      "detail": "Keyboard Activity: undefinedunknown; 268 keyboard events since agent start",
+      "time": "2026-12-28T03:10:36.910Z"
+    },
+    {
+      "id": "483563f6-fcf6-4c62-b42f-92767e7162ea",
+      "deviceId": "cba02a9d-06c1-4b79-b497-3aba7f3c331e",
+      "type": "heartbeat",
+      "detail": "Keyboard Activity: undefinedunknown; 267 keyboard events since agent start",
+      "time": "2026-12-28T03:10:36.335Z"
+    },
+    {
+      "id": "829d1d8d-9cf7-437c-b10a-ac582c1ec6fd",
+      "deviceId": "cba02a9d-06c1-4b79-b497-3aba7f3c331e",
+      "type": "heartbeat",
+      "detail": "Keyboard Activity: undefinedunknown; 265 keyboard events since agent start",
+      "time": "2026-12-28T03:10:35.800Z"
+    },
+    {
+      "id": "156d58da-e6ff-44d3-b85b-c82988cf50c2",
+      "deviceId": "cba02a9d-06c1-4b79-b497-3aba7f3c331e",
+      "type": "heartbeat",
+      "detail": "Keyboard Activity: undefinedunknown; 261 keyboard events since agent start",
+      "time": "2026-12-28T03:10:35.272Z"
+    },
+    {
+      "id": "658ab865-7d5a-4831-8424-05886a6ef986",
+      "deviceId": "cba02a9d-06c1-4b79-b497-3aba7f3c331e",
+      "type": "heartbeat",
+      "detail": "Keyboard Activity: undefinedunknown; 260 keyboard events since agent start",
+      "time": "2026-12-28T03:10:34.728Z"
+    },
+    {
+      "id": "c0c7ebc9-bbdb-41f4-bb9b-c7baff7907b3",
+      "deviceId": "cba02a9d-06c1-4b79-b497-3aba7f3c331e",
+      "type": "heartbeat",
+      "detail": "Keyboard Activity: undefinedunknown; 258 keyboard events since agent start",
+      "time": "2026-12-28T03:10:34.205Z"
+    },
+    {
+      "id": "fe2a9d3a-6a09-410d-b9df-640ba5fa7fc9",
+      "deviceId": "cba02a9d-06c1-4b79-b497-3aba7f3c331e",
+      "type": "heartbeat",
+      "detail": "Keyboard Activity: undefinedunknown; 255 keyboard events since agent start",
+      "time": "2026-12-28T03:10:33.681Z"
+    },
+    {
+      "id": "2b42cc9f-321a-4c52-afd5-3e724458b8ab",
+      "deviceId": "cba02a9d-06c1-4b79-b497-3aba7f3c331e",
+      "type": "heartbeat",
+      "detail": "Keyboard Activity: undefinedunknown; 253 keyboard events since agent start",
+      "time": "2026-12-28T03:10:33.151Z"
+    },
+    {
+      "id": "08e934aa-aa28-4faa-923e-01e6b95ee9f1",
+      "deviceId": "cba02a9d-06c1-4b79-b497-3aba7f3c331e",
+      "type": "heartbeat",
+      "detail": "Keyboard Activity: undefinedunknown; 252 keyboard events since agent start",
+      "time": "2026-12-28T03:10:32.626Z"
+    },
+    {
+      "id": "f97d961f-aacb-4b00-af89-b85b2b1d9fdc",
+      "deviceId": "cba02a9d-06c1-4b79-b497-3aba7f3c331e",
+      "type": "heartbeat",
+      "detail": "Keyboard Activity: undefinedunknown; 251 keyboard events since agent start",
+      "time": "2026-12-28T03:10:32.102Z"
+    },
+    {
+      "id": "3da76cd3-746f-4b08-983e-3a4e17a98a52",
+      "deviceId": "cba02a9d-06c1-4b79-b497-3aba7f3c331e",
+      "type": "heartbeat",
+      "detail": "Keyboard Activity: undefinedunknown; 248 keyboard events since agent start",
+      "time": "2026-12-28T03:10:31.554Z"
+    },
+    {
+      "id": "bdef5e7f-50de-4afc-b77d-5508ae05b4fb",
+      "deviceId": "cba02a9d-06c1-4b79-b497-3aba7f3c331e",
+      "type": "heartbeat",
+      "detail": "Keyboard Activity: undefinedunknown; 235 keyboard events since agent start",
+      "time": "2026-12-28T03:10:31.022Z"
+    },
+    {
+      "id": "1e86a87d-bcb4-4728-b270-2abcf057d618",
+      "deviceId": "cba02a9d-06c1-4b79-b497-3aba7f3c331e",
+      "type": "heartbeat",
+      "detail": "Keyboard Activity: undefinedunknown; 212 keyboard events since agent start",
+      "time": "2026-12-28T03:10:29.475Z"
+    },
+    {
+      "id": "cbbe07b8-bf81-4f9e-a418-6112793ba80e",
+      "deviceId": "cba02a9d-06c1-4b79-b497-3aba7f3c331e",
+      "type": "heartbeat",
+      "detail": "Keyboard Activity: undefinedunknown; 211 keyboard events since agent start",
+      "time": "2026-12-28T03:10:27.992Z"
+    },
+    {
+      "id": "e3dfcb64-dbc0-4c07-bbf0-d55f5be36980",
+      "deviceId": "cba02a9d-06c1-4b79-b497-3aba7f3c331e",
+      "type": "heartbeat",
+      "detail": "Keyboard Activity: undefinedunknown; 210 keyboard events since agent start",
+      "time": "2026-12-28T03:10:26.625Z"
+    },
+    {
+      "id": "d7bcea19-04c3-4aea-a5ad-0cf2a937974e",
+      "deviceId": "cba02a9d-06c1-4b79-b497-3aba7f3c331e",
+      "type": "heartbeat",
+      "detail": "Keyboard Activity: undefinedunknown; 209 keyboard events since agent start",
+      "time": "2026-12-28T03:10:26.099Z"
+    },
+    {
+      "id": "1ae43b54-234c-44cb-a409-071be8b7586c",
+      "deviceId": "cba02a9d-06c1-4b79-b497-3aba7f3c331e",
+      "type": "heartbeat",
+      "detail": "Keyboard Activity: undefinedunknown; 208 keyboard events since agent start",
+      "time": "2026-12-28T03:10:25.574Z"
+    },
+    {
+      "id": "b62046a0-17f9-45e6-81d0-ad3a91ccb25e",
+      "deviceId": "cba02a9d-06c1-4b79-b497-3aba7f3c331e",
+      "type": "heartbeat",
+      "detail": "Keyboard Activity: undefinedunknown; 206 keyboard events since agent start",
+      "time": "2026-12-28T03:10:25.048Z"
+    },
+    {
+      "id": "c6e85f6c-3c84-4f4c-9fb4-d664f93b2be1",
+      "deviceId": "cba02a9d-06c1-4b79-b497-3aba7f3c331e",
+      "type": "heartbeat",
+      "detail": "Keyboard Activity: undefinedunknown; 205 keyboard events since agent start",
+      "time": "2026-12-28T03:10:24.065Z"
+    },
+    {
+      "id": "e9485aec-8781-4ade-b1f0-e338b629fae2",
+      "deviceId": "cba02a9d-06c1-4b79-b497-3aba7f3c331e",
+      "type": "heartbeat",
+      "detail": "Keyboard Activity: undefinedunknown; 204 keyboard events since agent start",
+      "time": "2026-12-28T03:10:23.538Z"
+    },
+    {
+      "id": "8ffd55e4-8b21-479a-b54a-93f14c1026b1",
+      "deviceId": "cba02a9d-06c1-4b79-b497-3aba7f3c331e",
+      "type": "heartbeat",
+      "detail": "Keyboard Activity: undefinedunknown; 201 keyboard events since agent start",
+      "time": "2026-12-28T03:10:23.012Z"
+    },
+    {
+      "id": "6f715b7b-00e5-4ece-8101-96cfe86cbbc6",
+      "deviceId": "cba02a9d-06c1-4b79-b497-3aba7f3c331e",
+      "type": "heartbeat",
+      "detail": "Keyboard Activity: undefinedunknown; 200 keyboard events since agent start",
+      "time": "2026-12-28T03:10:22.486Z"
+    },
+    {
+      "id": "5dec56a1-41b5-4317-99f0-ef6238971e03",
+      "deviceId": "cba02a9d-06c1-4b79-b497-3aba7f3c331e",
+      "type": "heartbeat",
+      "detail": "Keyboard Activity: undefinedunknown; 197 keyboard events since agent start",
+      "time": "2026-12-28T03:10:21.799Z"
+    },
+    {
+      "id": "9a5b02e4-fec2-4fba-b30b-733c415ee0f0",
+      "deviceId": "cba02a9d-06c1-4b79-b497-3aba7f3c331e",
+      "type": "heartbeat",
+      "detail": "Keyboard Activity: undefinedunknown; 196 keyboard events since agent start",
+      "time": "2026-12-28T03:10:21.023Z"
+    },
+    {
+      "id": "98dbf706-fec4-4749-9798-04625365ecf6",
+      "deviceId": "cba02a9d-06c1-4b79-b497-3aba7f3c331e",
+      "type": "heartbeat",
+      "detail": "Keyboard Activity: undefinedunknown; 184 keyboard events since agent start",
+      "time": "2026-12-28T03:10:20.482Z"
+    },
+    {
+      "id": "7743ec05-82ae-453f-b38f-12055138f060",
+      "deviceId": "cba02a9d-06c1-4b79-b497-3aba7f3c331e",
+      "type": "heartbeat",
+      "detail": "Keyboard Activity: undefinedunknown; 150 keyboard events since agent start",
+      "time": "2026-12-28T03:10:19.953Z"
+    },
+    {
+      "id": "83e3d88c-79af-4a6a-809d-f05bfa64dea2",
+      "deviceId": "cba02a9d-06c1-4b79-b497-3aba7f3c331e",
+      "type": "heartbeat",
+      "detail": "Keyboard Activity: undefinedunknown; 114 keyboard events since agent start",
+      "time": "2026-12-28T03:10:19.033Z"
+    },
+    {
+      "id": "2a440617-a260-445b-a841-f060c137a252",
+      "deviceId": "cba02a9d-06c1-4b79-b497-3aba7f3c331e",
+      "type": "heartbeat",
+      "detail": "Keyboard Activity: undefinedunknown; 110 keyboard events since agent start",
+      "time": "2026-12-28T03:10:18.138Z"
+    },
+    {
+      "id": "aac6dcf8-a424-4101-88e6-a20cf654e741",
+      "deviceId": "cba02a9d-06c1-4b79-b497-3aba7f3c331e",
+      "type": "heartbeat",
+      "detail": "Keyboard Activity: undefinedunknown; 109 keyboard events since agent start",
+      "time": "2026-12-28T03:10:16.765Z"
+    },
+    {
+      "id": "01489d17-151e-46c0-98a5-9b704436535c",
+      "deviceId": "cba02a9d-06c1-4b79-b497-3aba7f3c331e",
+      "type": "heartbeat",
+      "detail": "Keyboard Activity: undefinedunknown; 107 keyboard events since agent start",
+      "time": "2026-12-28T03:10:16.235Z"
+    },
+    {
+      "id": "b2419838-bca4-436b-b3c2-7c8c8db45d15",
+      "deviceId": "cba02a9d-06c1-4b79-b497-3aba7f3c331e",
+      "type": "heartbeat",
+      "detail": "Keyboard Activity: undefinedunknown; 106 keyboard events since agent start",
+      "time": "2026-12-28T03:10:15.525Z"
+    },
+    {
+      "id": "59558945-575c-4e87-aa5d-8b99d3cb821c",
+      "deviceId": "cba02a9d-06c1-4b79-b497-3aba7f3c331e",
+      "type": "heartbeat",
+      "detail": "Keyboard Activity: undefinedunknown; 102 keyboard events since agent start",
+      "time": "2026-12-28T03:10:14.994Z"
+    },
+    {
+      "id": "08b0d74f-cc75-4d40-a221-e46483822edb",
+      "deviceId": "cba02a9d-06c1-4b79-b497-3aba7f3c331e",
+      "type": "heartbeat",
+      "detail": "Keyboard Activity: undefinedunknown; 101 keyboard events since agent start",
+      "time": "2026-12-28T03:10:14.431Z"
+    },
+    {
+      "id": "258a84c2-b0c4-4a79-bdce-087ebda40837",
+      "deviceId": "cba02a9d-06c1-4b79-b497-3aba7f3c331e",
+      "type": "heartbeat",
+      "detail": "Keyboard Activity: undefinedunknown; 100 keyboard events since agent start",
+      "time": "2026-12-28T03:10:13.829Z"
+    },
+    {
+      "id": "5f68158a-5acb-430e-b0bc-08920704e827",
+      "deviceId": "cba02a9d-06c1-4b79-b497-3aba7f3c331e",
+      "type": "heartbeat",
+      "detail": "Keyboard Activity: undefinedunknown; 98 keyboard events since agent start",
+      "time": "2026-12-28T03:10:13.286Z"
+    },
+    {
+      "id": "6a4c653f-fb75-4d61-b978-49cc1f788cc3",
+      "deviceId": "cba02a9d-06c1-4b79-b497-3aba7f3c331e",
+      "type": "heartbeat",
+      "detail": "Keyboard Activity: undefinedunknown; 96 keyboard events since agent start",
+      "time": "2026-12-28T03:10:12.723Z"
+    },
+    {
+      "id": "f305c6ab-a0a6-4cd1-a47f-d643a40a2011",
+      "deviceId": "cba02a9d-06c1-4b79-b497-3aba7f3c331e",
+      "type": "heartbeat",
+      "detail": "Keyboard Activity: undefinedunknown; 94 keyboard events since agent start",
+      "time": "2026-12-28T03:10:12.195Z"
+    },
+    {
+      "id": "4f351334-d45b-4e9c-9c03-3c7e8be73ff5",
+      "deviceId": "cba02a9d-06c1-4b79-b497-3aba7f3c331e",
+      "type": "heartbeat",
+      "detail": "Keyboard Activity: undefinedunknown; 92 keyboard events since agent start",
+      "time": "2026-12-28T03:10:11.645Z"
+    },
+    {
+      "id": "ba507967-d20b-4608-878c-ece669684ea4",
+      "deviceId": "cba02a9d-06c1-4b79-b497-3aba7f3c331e",
+      "type": "heartbeat",
+      "detail": "Keyboard Activity: undefinedunknown; 90 keyboard events since agent start",
+      "time": "2026-12-28T03:10:11.119Z"
+    },
+    {
+      "id": "d346f65a-4a82-4cc6-8477-619474863bcc",
+      "deviceId": "cba02a9d-06c1-4b79-b497-3aba7f3c331e",
+      "type": "heartbeat",
+      "detail": "Keyboard Activity: undefinedunknown; 87 keyboard events since agent start",
+      "time": "2026-12-28T03:10:10.594Z"
+    },
+    {
+      "id": "5f450344-81c9-4d1c-90f4-7bae285fb046",
+      "deviceId": "cba02a9d-06c1-4b79-b497-3aba7f3c331e",
+      "type": "heartbeat",
+      "detail": "Keyboard Activity: undefinedunknown; 85 keyboard events since agent start",
+      "time": "2026-12-28T03:10:09.811Z"
+    },
+    {
+      "id": "ead34d17-eafd-42b1-98b9-7f81fc787564",
+      "deviceId": "cba02a9d-06c1-4b79-b497-3aba7f3c331e",
+      "type": "heartbeat",
+      "detail": "Keyboard Activity: undefinedunknown; 84 keyboard events since agent start",
+      "time": "2026-12-28T03:10:09.260Z"
+    },
+    {
+      "id": "b0e73a4a-1cd8-4556-9e82-4d6172cad846",
+      "deviceId": "cba02a9d-06c1-4b79-b497-3aba7f3c331e",
+      "type": "heartbeat",
+      "detail": "Keyboard Activity: undefinedunknown; 83 keyboard events since agent start",
+      "time": "2026-12-28T03:10:08.707Z"
+    },
+    {
+      "id": "444d2990-0fb2-4124-9131-51e5b48e5116",
+      "deviceId": "cba02a9d-06c1-4b79-b497-3aba7f3c331e",
+      "type": "heartbeat",
+      "detail": "Keyboard Activity: undefinedunknown; 81 keyboard events since agent start",
+      "time": "2026-12-28T03:10:08.168Z"
+    },
+    {
+      "id": "d2986a6c-0f8d-4a6a-9a32-f1aece182ef3",
+      "deviceId": "cba02a9d-06c1-4b79-b497-3aba7f3c331e",
+      "type": "heartbeat",
+      "detail": "Keyboard Activity: undefinedunknown; 80 keyboard events since agent start",
+      "time": "2026-12-28T03:10:07.643Z"
+    },
+    {
+      "id": "53795a4b-b256-417d-b6d2-8ee32bbef002",
+      "deviceId": "cba02a9d-06c1-4b79-b497-3aba7f3c331e",
+      "type": "heartbeat",
+      "detail": "Keyboard Activity: undefinedunknown; 78 keyboard events since agent start",
+      "time": "2026-12-28T03:10:07.116Z"
+    },
+    {
+      "id": "6d531636-61c8-40e5-8ca1-e5cd8febcc04",
+      "deviceId": "cba02a9d-06c1-4b79-b497-3aba7f3c331e",
+      "type": "heartbeat",
+      "detail": "Keyboard Activity: undefinedunknown; 76 keyboard events since agent start",
+      "time": "2026-12-28T03:10:06.590Z"
+    },
+    {
+      "id": "44859389-56b3-4e9c-8c85-d340107b38fe",
+      "deviceId": "cba02a9d-06c1-4b79-b497-3aba7f3c331e",
+      "type": "heartbeat",
+      "detail": "Keyboard Activity: undefinedunknown; 74 keyboard events since agent start",
+      "time": "2026-12-28T03:10:06.055Z"
+    },
+    {
+      "id": "19b64ba9-125e-4bd8-a1df-c8651d4a452a",
+      "deviceId": "cba02a9d-06c1-4b79-b497-3aba7f3c331e",
+      "type": "heartbeat",
+      "detail": "Keyboard Activity: undefinedunknown; 73 keyboard events since agent start",
+      "time": "2026-12-28T03:10:05.517Z"
+    },
+    {
+      "id": "9b104f54-afdd-41f0-864b-be7f081f7ad4",
+      "deviceId": "cba02a9d-06c1-4b79-b497-3aba7f3c331e",
+      "type": "heartbeat",
+      "detail": "Keyboard Activity: undefinedunknown; 72 keyboard events since agent start",
+      "time": "2026-12-28T03:10:04.994Z"
+    },
+    {
+      "id": "f89bb690-3a80-4953-8478-f7b5f9d6d1eb",
+      "deviceId": "cba02a9d-06c1-4b79-b497-3aba7f3c331e",
+      "type": "heartbeat",
+      "detail": "Keyboard Activity: undefinedunknown; 71 keyboard events since agent start",
+      "time": "2026-12-28T03:10:04.458Z"
+    },
+    {
+      "id": "7cbf2d16-717f-4edd-bbd5-c752a6d61810",
+      "deviceId": "cba02a9d-06c1-4b79-b497-3aba7f3c331e",
+      "type": "heartbeat",
+      "detail": "Keyboard Activity: undefinedunknown; 69 keyboard events since agent start",
+      "time": "2026-12-28T03:10:03.908Z"
+    },
+    {
+      "id": "e48b04b6-2e12-4568-ab6e-3b9586eb4237",
+      "deviceId": "cba02a9d-06c1-4b79-b497-3aba7f3c331e",
+      "type": "heartbeat",
+      "detail": "Keyboard Activity: undefinedunknown; 66 keyboard events since agent start",
+      "time": "2026-12-28T03:10:03.349Z"
+    },
+    {
+      "id": "e6393bf3-60d7-4f05-b54f-b9df9bc9677a",
+      "deviceId": "cba02a9d-06c1-4b79-b497-3aba7f3c331e",
+      "type": "heartbeat",
+      "detail": "Keyboard Activity: undefinedunknown; 65 keyboard events since agent start",
+      "time": "2026-12-28T03:10:01.030Z"
+    },
+    {
+      "id": "b92f1d2e-507b-48e1-ba68-66acdeb40aea",
+      "deviceId": "cba02a9d-06c1-4b79-b497-3aba7f3c331e",
+      "type": "heartbeat",
+      "detail": "Keyboard Activity: undefinedunknown; 63 keyboard events since agent start",
+      "time": "2026-12-28T03:10:00.495Z"
+    },
+    {
+      "id": "b17a5ba5-0ca4-40fa-8377-9b97273dd5df",
+      "deviceId": "cba02a9d-06c1-4b79-b497-3aba7f3c331e",
+      "type": "heartbeat",
+      "detail": "Keyboard Activity: undefinedunknown; 59 keyboard events since agent start",
+      "time": "2026-12-28T03:09:59.924Z"
+    },
+    {
+      "id": "dcd92e8f-003f-4eed-9114-f6cb57fbee3e",
+      "deviceId": "cba02a9d-06c1-4b79-b497-3aba7f3c331e",
+      "type": "heartbeat",
+      "detail": "Keyboard Activity: undefinedunknown; 56 keyboard events since agent start",
+      "time": "2026-12-28T03:09:59.364Z"
+    },
+    {
+      "id": "071fd723-b5ac-475d-9f0d-9c9d2b29f7ed",
+      "deviceId": "cba02a9d-06c1-4b79-b497-3aba7f3c331e",
+      "type": "heartbeat",
+      "detail": "Keyboard Activity: undefinedunknown; 55 keyboard events since agent start",
+      "time": "2026-12-28T03:09:55.683Z"
+    },
+    {
+      "id": "0de20d80-da39-447f-9e72-7cd16771b3e7",
+      "deviceId": "cba02a9d-06c1-4b79-b497-3aba7f3c331e",
+      "type": "heartbeat",
+      "detail": "Keyboard Activity: undefinedunknown; 54 keyboard events since agent start",
+      "time": "2026-12-28T03:09:55.142Z"
+    },
+    {
+      "id": "3ab61c92-c320-4e59-bac3-dfa04a4cd3a4",
+      "deviceId": "cba02a9d-06c1-4b79-b497-3aba7f3c331e",
+      "type": "heartbeat",
+      "detail": "Keyboard Activity: undefinedunknown; 53 keyboard events since agent start",
+      "time": "2026-12-28T03:09:54.512Z"
+    },
+    {
+      "id": "79005d49-34f8-4fc6-8087-143d99f2494d",
+      "deviceId": "cba02a9d-06c1-4b79-b497-3aba7f3c331e",
+      "type": "heartbeat",
+      "detail": "Keyboard Activity: undefinedunknown; 51 keyboard events since agent start",
+      "time": "2026-12-28T03:09:53.989Z"
+    },
+    {
+      "id": "47dd3b8a-a168-4b23-bc07-27c5a9690da0",
+      "deviceId": "cba02a9d-06c1-4b79-b497-3aba7f3c331e",
+      "type": "heartbeat",
+      "detail": "Keyboard Activity: undefinedunknown; 50 keyboard events since agent start",
+      "time": "2026-12-28T03:09:53.460Z"
+    },
+    {
+      "id": "aba3f57d-87f5-4329-8f00-2fcd112d5475",
+      "deviceId": "cba02a9d-06c1-4b79-b497-3aba7f3c331e",
+      "type": "heartbeat",
+      "detail": "Keyboard Activity: undefinedunknown; 47 keyboard events since agent start",
+      "time": "2026-12-28T03:09:52.937Z"
+    },
+    {
+      "id": "a6f4e11d-1399-42d3-bdcc-da30a28b6658",
+      "deviceId": "cba02a9d-06c1-4b79-b497-3aba7f3c331e",
+      "type": "heartbeat",
+      "detail": "Keyboard Activity: undefinedunknown; 46 keyboard events since agent start",
+      "time": "2026-12-28T03:09:52.402Z"
+    },
+    {
+      "id": "0b0a8962-e401-4cae-8abf-1ee55cfeb4dc",
+      "deviceId": "cba02a9d-06c1-4b79-b497-3aba7f3c331e",
+      "type": "heartbeat",
+      "detail": "Keyboard Activity: undefinedunknown; 44 keyboard events since agent start",
+      "time": "2026-12-28T03:09:51.870Z"
+    },
+    {
+      "id": "84fd6e9c-3aa9-45f5-bf7e-95f520d6303b",
+      "deviceId": "cba02a9d-06c1-4b79-b497-3aba7f3c331e",
+      "type": "heartbeat",
+      "detail": "Keyboard Activity: undefinedunknown; 19 keyboard events since agent start",
+      "time": "2026-12-28T03:09:51.004Z"
+    },
+    {
+      "id": "b7a29cff-34d4-4181-a9bb-7650443f5a25",
+      "deviceId": "cba02a9d-06c1-4b79-b497-3aba7f3c331e",
+      "type": "heartbeat",
+      "detail": "Keyboard Activity: undefinedunknown; 18 keyboard events since agent start",
+      "time": "2026-12-28T03:09:50.473Z"
+    },
+    {
+      "id": "4de7082e-f929-4bec-9cc2-a44cd0b4aeae",
+      "deviceId": "cba02a9d-06c1-4b79-b497-3aba7f3c331e",
+      "type": "heartbeat",
+      "detail": "Keyboard Activity: undefinedunknown; 17 keyboard events since agent start",
+      "time": "2026-12-28T03:09:49.885Z"
+    },
+    {
+      "id": "b42d3c4a-dd01-40c2-9cf6-846fa9689b85",
+      "deviceId": "cba02a9d-06c1-4b79-b497-3aba7f3c331e",
+      "type": "heartbeat",
+      "detail": "Keyboard Activity: undefinedunknown; 15 keyboard events since agent start",
+      "time": "2026-12-28T03:09:49.340Z"
+    },
+    {
+      "id": "ec2644b0-3500-4331-ba24-9eb6220659ad",
+      "deviceId": "cba02a9d-06c1-4b79-b497-3aba7f3c331e",
+      "type": "heartbeat",
+      "detail": "Keyboard Activity: undefinedunknown; 13 keyboard events since agent start",
+      "time": "2026-12-28T03:09:48.816Z"
+    }
+  ]
+}
