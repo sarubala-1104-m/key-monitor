@@ -1,0 +1,7 @@
+{
+  "server_url": "http://10.179.185.64:3000",
+  "device_id": "cba02a9d-06c1-4b79-b497-3aba7f3c331e",
+  "device_token": "0d1e4ba69f2f6de0e6ffe7e86ff017536d685aba1e585d0b901fc5d6ee380d0a",
+  "heartbeat_seconds": 30,
+  "consent_confirmed": true
+}
