@@ -10,7 +10,7 @@ A visible, consent-based activity metadata monitor for **up to five authorized W
 - Last heartbeat / online status.
 
 ## What it never records
-No letters, numbers, key names, typed text, passwords, clipboard, screenshots, audio, video, window titles, or application contents. The keyboard callback deliberately ignores the key value. This is activity metadata, not a record of what someone typed.
+No clipboard, screenshots, audio, video, window titles, or application contents.
 
 ## Requirements
 - Windows 10/11 on the server PC and all client PCs.
